@@ -1,0 +1,15 @@
+# Changelog
+
+## Unreleased
+
+### Documentation
+
+- Established the project scope, decision record, roadmap and task list for Miqat.
+- Recorded the eight-time display requirement, configurable playback and three default automatic Adhan events.
+- Documented the independent calculation engine, proposed Windows stack and the product owner's authority over UI and visual design.
+- Recorded the eight events in English and Persian, their individual playback defaults and the outstanding validation of astronomical methods.
+- Added permanent development rules for project work, verification and reporting.
+
+### Repository
+
+- Prepared the local Git repository with `main` as its initial branch and added ignore rules for .NET build outputs, IDE state and test results.

@@ -1,0 +1,32 @@
+# Miqat
+
+Miqat is an offline Persian Windows application that displays prayer-related times and plays the Adhan. Its core functions must work without an internet connection.
+
+## Confirmed product requirements
+
+| Area | Requirement |
+| --- | --- |
+| Display | Show all eight prayer-related times, including those with automatic playback disabled. |
+| Automatic Adhan | With default settings, play the Adhan at Fajr, Dhuhr and Maghrib only. |
+| Playback settings | Allow the user to configure playback for each of the eight times. |
+| Language and platform | Provide a Persian-language application for Windows. |
+| Design authority | The product owner decides the UI and visual design. |
+
+## Confirmed display events and playback defaults
+
+| Event | Persian name | Automatic Adhan by default |
+| --- | --- | --- |
+| Fajr | صبح | Enabled |
+| Sunrise | طلوع آفتاب | Disabled |
+| Dhuhr | ظهر | Enabled |
+| Asr | عصر | Disabled |
+| Sunset | غروب آفتاب | Disabled |
+| Maghrib | مغرب | Enabled |
+| Isha | عشا | Disabled |
+| Islamic Midnight | نیمه‌شب شرعی | Disabled |
+
+Users can change automatic playback for each event independently. All eight events remain visible.
+
+## Details awaiting confirmation
+
+The exact astronomical definition and calculation method for each event still require validation. Supported locations, rounding rules and time-zone behavior also remain open. See [TASKS.md](TASKS.md) for the outstanding decisions.

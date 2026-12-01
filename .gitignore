@@ -1,0 +1,20 @@
+# .NET build and package outputs
+[Bb]in/
+[Oo]bj/
+artifacts/
+*.nupkg
+*.snupkg
+
+# Local IDE state
+.vs/
+.idea/
+*.user
+*.suo
+*.rsuser
+*.sln.docstates
+
+# Test results and coverage
+[Tt]est[Rr]esults/
+*.trx
+*.coverage
+*.coveragexml
