@@ -2,7 +2,7 @@
 
 ## Confirmed boundary
 
-The astronomical calculation engine must be independent of the UI. It computes the eight events listed in [PROJECT.md](PROJECT.md). Display settings and playback preferences must not change its results. The engine must be callable without a desktop window, an audio device or an internet connection. The exact astronomical method for each event still requires validation.
+The astronomical calculation engine must be independent of the UI. Its planned output is the eight events listed in [REQUIREMENTS.md](REQUIREMENTS.md). Display settings and playback preferences must not change its results. The engine must be callable without a desktop window, an audio device or an internet connection. The exact astronomical method for each event still requires validation.
 
 ## Solution structure
 

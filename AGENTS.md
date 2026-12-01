@@ -4,7 +4,7 @@ Miqat is an offline Persian Windows application for prayer times and Adhan. The 
 
 ## Permanent development rules
 
-1. At the start of every session, read all project documentation. Start here, then read [PROJECT.md](PROJECT.md), [ARCHITECTURE.md](ARCHITECTURE.md), [ROADMAP.md](ROADMAP.md), [DECISIONS.md](DECISIONS.md), [TASKS.md](TASKS.md), [CHANGELOG.md](CHANGELOG.md) and [DESIGN.md](DESIGN.md).
+1. At the start of every session, read this file and all project documentation listed in [README.md](README.md).
 2. Carry out approved development tasks autonomously.
 3. Write modular, clean, testable and extensible code.
 4. Keep the astronomical calculation engine independent of the graphical interface. It must run and be testable without launching the desktop application.
@@ -18,3 +18,16 @@ Miqat is an offline Persian Windows application for prayer times and Adhan. The 
 12. Verify the result before reporting a task as complete.
 13. Use UTF-8 for all documentation and English for terminal reports.
 14. Report errors, failed tests, blockers, assumptions and unresolved decisions clearly.
+
+## Permanent, confirmed portability policy
+
+Miqat must be transferable at every stage to another OpenAI account, AI provider, model, coding agent or human developer.
+
+1. Preserve all essential project knowledge in the local repository so a successor can work without AI chat history.
+2. Record architectural decisions, requirements, research, assumptions and significant changes in the local files identified in [README.md](README.md).
+3. Avoid unnecessary dependencies on proprietary AI services, accounts and APIs.
+4. Keep building, running, testing and maintenance possible with standard development tools and without AI.
+5. Document every significant product-owner decision. Place approved UI, graphic and visual identity guidance in [DESIGN.md](DESIGN.md) and link it from the decision record.
+6. After each significant development phase, update [STATUS.md](STATUS.md) with the verified state and [HANDOFF.md](HANDOFF.md) with instructions for continuing.
+7. Write documentation that both human developers and other AI agents can understand without account-specific context.
+8. Keep passwords, API keys, access tokens and account login details out of source code, documentation and Git history.

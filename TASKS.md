@@ -13,6 +13,10 @@
 - [x] Configure the three references to Core and add a test that loads Core in the test host.
 - [x] Restore and build all four projects, pass the xUnit smoke test and run the console entry point.
 
+## Project portability
+
+- [x] Record permanent portability rules and provide local build, status, handoff, research and backup documentation.
+
 ## Pending decisions
 
 - [ ] Validate the exact astronomical definition and method for each of the eight confirmed events.

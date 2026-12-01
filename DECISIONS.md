@@ -13,6 +13,19 @@
 | Use C#, .NET 10 and xUnit for the infrastructure phase. | Core, Services, Console and Tests share one solution. Services, Console and Tests each reference only Core among the projects. |
 | Limit this phase to scaffolding and infrastructure verification. | Calculation algorithms and application features require further authorization. |
 
+## Permanent, confirmed portability policy
+
+Miqat must be transferable at every stage to another OpenAI account, AI provider, model, coding agent or human developer.
+
+1. Preserve all essential project knowledge in the local repository so a successor can work without AI chat history.
+2. Record architectural decisions, requirements, research, assumptions and significant changes in the local files identified in [README.md](README.md).
+3. Avoid unnecessary dependencies on proprietary AI services, accounts and APIs.
+4. Keep building, running, testing and maintenance possible with standard development tools and without AI.
+5. Document every significant product-owner decision. Place approved UI, graphic and visual identity guidance in [DESIGN.md](DESIGN.md) and link it from the decision record.
+6. After each significant development phase, update [STATUS.md](STATUS.md) with the verified state and [HANDOFF.md](HANDOFF.md) with instructions for continuing.
+7. Write documentation that both human developers and other AI agents can understand without account-specific context.
+8. Keep passwords, API keys, access tokens and account login details out of source code, documentation and Git history.
+
 ## Proposed
 
 WPF and MVVM are proposed for future Windows UI development. The component responsibilities in [ARCHITECTURE.md](ARCHITECTURE.md) are proposed within the confirmed engine boundary.

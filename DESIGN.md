@@ -2,11 +2,7 @@
 
 The product owner makes all UI and visual design decisions for Miqat. This document is the place to record those decisions as they are approved.
 
-## Requirements for design review
-
-- Present all eight events identified in [PROJECT.md](PROJECT.md) in the Persian Windows application.
-- Keep each time visible regardless of its playback setting.
-- Support playback configuration for each time. The default automatic Adhan events are Fajr, Dhuhr and Maghrib.
+Use the confirmed display and playback requirements in [REQUIREMENTS.md](REQUIREMENTS.md) during design review.
 
 ## Design direction awaiting the product owner
 

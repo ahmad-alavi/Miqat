@@ -9,6 +9,8 @@
 
 ### Documentation
 
+- Recorded the confirmed AI-independence rules and added a local documentation index, requirements reference, handoff, status, build instructions, research record and offline backup procedure.
+
 - Established the project scope, decision record, roadmap and task list for Miqat.
 - Recorded the eight-time display requirement, configurable playback and three default automatic Adhan events.
 - Documented the independent calculation engine, proposed Windows stack and the product owner's authority over UI and visual design.

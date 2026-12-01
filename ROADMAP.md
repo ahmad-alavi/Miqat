@@ -1,6 +1,6 @@
 # Roadmap
 
-The documentation and Git baseline is in place. The current phase establishes the solution and test infrastructure. The sequence below is proposed and carries no delivery dates.
+See [STATUS.md](STATUS.md) for completed infrastructure and current capabilities. The sequence below is proposed and carries no delivery dates.
 
 | Phase | Intended outcome | Completion evidence |
 | --- | --- | --- |
