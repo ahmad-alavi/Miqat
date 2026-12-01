@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Miqat.Console/Miqat.Console.csproj" />
+    <Project Path="src/Miqat.Core/Miqat.Core.csproj" />
+    <Project Path="src/Miqat.Services/Miqat.Services.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Miqat.Tests/Miqat.Tests.csproj" />
+  </Folder>
+</Solution>

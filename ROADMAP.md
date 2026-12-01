@@ -1,6 +1,6 @@
 # Roadmap
 
-The current phase covers documentation and local Git setup. The sequence below is proposed and carries no delivery dates.
+The documentation and Git baseline is in place. The current phase establishes the solution and test infrastructure. The sequence below is proposed and carries no delivery dates.
 
 | Phase | Intended outcome | Completion evidence |
 | --- | --- | --- |

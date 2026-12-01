@@ -4,14 +4,18 @@
 
 The astronomical calculation engine must be independent of the UI. It computes the eight events listed in [PROJECT.md](PROJECT.md). Display settings and playback preferences must not change its results. The engine must be callable without a desktop window, an audio device or an internet connection. The exact astronomical method for each event still requires validation.
 
-## Proposed stack
+## Solution structure
 
-| Technology | Proposed role |
-| --- | --- |
-| C# and .NET 10 | Language and runtime |
-| WPF | Windows desktop UI |
-| MVVM | Separation of presentation state from views |
-| xUnit | Automated tests, including calculation tests independent of WPF |
+`Miqat.slnx` contains four C# projects targeting `net10.0`.
+
+| Project | Responsibility | Project references |
+| --- | --- | --- |
+| `src/Miqat.Core` | Independent library reserved for astronomical calculations. | None |
+| `src/Miqat.Services` | Library reserved for scheduling, audio playback and settings. | Miqat.Core |
+| `src/Miqat.Console` | Command-line entry point for exercising future calculations. | Miqat.Core |
+| `tests/Miqat.Tests` | xUnit tests. The infrastructure test loads the Core assembly in the test host. | Miqat.Core |
+
+Core uses only the .NET base framework. It has no GUI, network or audio dependencies. WPF and MVVM are proposed for a future desktop project.
 
 ## Proposed component responsibilities
 
@@ -20,4 +24,4 @@ The astronomical calculation engine must be independent of the UI. It computes t
 - **Desktop adapters** handle the system clock, local preferences and audio output. These responsibilities sit outside the engine.
 - **Presentation layer** receives the eight times and the playback settings. The product owner determines how users see and interact with them.
 
-These boundaries beyond UI independence are proposals. The calculation method, time-zone data source, storage format, audio mechanism and project layout await decisions.
+These boundaries beyond UI independence are proposals. The calculation method, time-zone data source, storage format and audio mechanism await decisions.

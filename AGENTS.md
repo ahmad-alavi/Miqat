@@ -1,6 +1,6 @@
 # Working on Miqat
 
-Miqat is an offline Persian Windows application for prayer times and Adhan. The current phase covers documentation and local Git setup. Application implementation requires explicit authorization.
+Miqat is an offline Persian Windows application for prayer times and Adhan. The current phase covers the C# solution and test infrastructure. Feature implementation requires separate authorization.
 
 ## Permanent development rules
 

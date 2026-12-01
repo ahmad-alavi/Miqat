@@ -7,15 +7,21 @@
 - [x] Record the eight confirmed events, their Persian names and their individual playback defaults.
 - [x] Record the permanent development rules and prepare the local repository with a `main` branch and .NET ignore rules.
 
+## Programming infrastructure
+
+- [x] Create the .NET 10 solution, the three source projects and the xUnit test project.
+- [x] Configure the three references to Core and add a test that loads Core in the test host.
+- [x] Restore and build all four projects, pass the xUnit smoke test and run the console entry point.
+
 ## Pending decisions
 
 - [ ] Validate the exact astronomical definition and method for each of the eight confirmed events.
 - [ ] Agree on the calculation method, rounding rules and expected results for representative dates and locations.
 - [ ] Specify supported locations, how users supply a location offline and which time zone applies to calculations and playback.
 - [ ] Define playback behavior when Windows is asleep or the application is closed at a scheduled time.
-- [ ] Review the proposed C#, .NET 10, WPF, MVVM and xUnit stack.
+- [ ] Review the proposed WPF and MVVM approach for the desktop UI.
 - [ ] Obtain UI and visual design direction from the product owner.
-- [ ] Obtain authorization to begin implementation.
+- [ ] Obtain authorization for feature implementation.
 
 ## Proposed acceptance checks for later implementation
 

@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### Programming infrastructure
+
+- Added the .NET 10 solution with Core and Services libraries, a console entry point and an xUnit test project.
+- Added a smoke test for loading Core independently in the test host.
+
 ### Documentation
 
 - Established the project scope, decision record, roadmap and task list for Miqat.
