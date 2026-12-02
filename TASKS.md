@@ -27,7 +27,8 @@
 
 - [ ] Validate the exact astronomical definition and method for each of the eight confirmed events.
 - [ ] Agree on the calculation method, rounding rules and expected results for representative dates and locations.
-- [ ] Specify supported locations, how users supply a location offline and which time zone applies to calculations and playback.
+- [x] Record offline selection of a city as the user's way to obtain local times.
+- [ ] Establish the supported city list, coordinate source and time-zone data for calculation and playback.
 - [ ] Define playback behavior when Windows is asleep or the application is closed at a scheduled time.
 - [ ] Review the proposed WPF and MVVM approach for the desktop UI.
 - [ ] Obtain UI and visual design direction from the product owner.
@@ -37,5 +38,6 @@
 
 - [ ] Compare engine results with the agreed reference cases without loading the UI.
 - [ ] Verify on Windows that all eight times appear with the network disconnected.
+- [ ] Offline, select two supported cities successively for the same date. Check each timetable against that city's reference values and verify that upcoming enabled Adhan events follow the second city's times after the switch.
 - [ ] With default settings, verify automatic Adhan at Fajr, Dhuhr and Maghrib only.
 - [ ] Disable playback for a default event and enable it for another time. Verify the new playback behavior and that all eight times remain visible.

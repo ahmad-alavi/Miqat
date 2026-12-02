@@ -7,6 +7,7 @@ Miqat is an offline Persian Windows application that displays prayer-related tim
 | Area | Requirement |
 | --- | --- |
 | Display | Show all eight prayer-related times, including those with automatic playback disabled. |
+| City selection | The user can select a supported city while offline. Display the eight local times for the selected city and date. Changing the city updates the timetable and the schedule for upcoming enabled Adhan events. |
 | Reference times | For each event announced by Islamic Republic of Iran Broadcasting (IRIB), match the announced local time for the same city and date at the precision IRIB publishes. |
 | Automatic Adhan | With default settings, play the Adhan at Fajr, Dhuhr and Maghrib only. |
 | Playback settings | Allow the user to configure playback for each of the eight times. |

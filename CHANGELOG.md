@@ -9,6 +9,8 @@
 
 ### Documentation
 
+- Recorded offline city selection and an acceptance check for changing the city used for the timetable and upcoming Adhan.
+
 - Compared four published conventions against the regional bulletins with a reproducible offline script. The Tehran convention was the closest in this sample.
 
 - Added four offline reference cases with 23 published event times for Mashhad and Ahvaz, retaining the precision of the regional IRIB channel posts.
