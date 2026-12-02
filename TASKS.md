@@ -39,6 +39,7 @@
 
 - [ ] Compare engine results with the agreed reference cases without loading the UI.
 - [ ] Verify on Windows that all eight times appear with the network disconnected.
+- [x] Collect a same-day reference for Mashhad, Ahvaz and Qom on 11 Azar 1405.
 - [ ] Offline, select two supported cities successively for the same date. Check each timetable against that city's reference values and verify that upcoming enabled Adhan events follow the second city's times after the switch.
 - [ ] With default settings, verify automatic Adhan at Fajr, Dhuhr and Maghrib only.
 - [ ] Disable playback for a default event and enable it for another time. Verify the new playback behavior and that all eight times remain visible.

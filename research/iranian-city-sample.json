@@ -23,6 +23,15 @@
       "timeZone": "Asia/Tehran"
     },
     {
+      "geonameId": 119208,
+      "name": "Qom",
+      "persianName": "قم",
+      "persianProvince": "قم",
+      "latitude": 34.64010,
+      "longitude": 50.87640,
+      "timeZone": "Asia/Tehran"
+    },
+    {
       "geonameId": 144448,
       "name": "Ahvaz",
       "persianName": "اهواز",

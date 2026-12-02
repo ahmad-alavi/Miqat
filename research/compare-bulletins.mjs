@@ -1,4 +1,4 @@
-// Offline comparison for the archived Iranian bulletins (UTC+03:30 on all four dates).
+// Offline comparison for the archived Iranian bulletins (UTC+03:30 on the sampled dates).
 // Sources and conventions are documented in RESEARCH.md.
 import { readFileSync } from 'node:fs';
 

@@ -30,9 +30,9 @@ Miqat must be transferable at every stage to another OpenAI account, AI provider
 
 ## Proposed
 
-Evaluate GeoNames as a source of offline city identifiers, coordinates and time zones. The [research sample](research/iranian-city-sample.json) covers the three cities investigated so far. The sample does not define release coverage.
+Evaluate GeoNames as a source of offline city identifiers, coordinates and time zones. The [research sample](research/iranian-city-sample.json) covers the four cities investigated so far. The sample does not define release coverage.
 
-Use the Tehran profile as the first candidate for validating the offline engine. It ranked closest on the four archived IRIB bulletins. The confirmed accuracy target is the IRIB announcement for the selected city and date. See [the numerical comparison](RESEARCH.md#which-convention-best-reproduces-the-bulletins).
+Use the Tehran profile as the first candidate for validating the offline engine. It ranked closest on the archived IRIB bulletins. The confirmed accuracy target is the IRIB announcement for the selected city and date. See [the numerical comparison](RESEARCH.md#which-convention-best-reproduces-the-bulletins).
 
 WPF and MVVM are proposed for future Windows UI development. The component responsibilities in [ARCHITECTURE.md](ARCHITECTURE.md) are proposed within the confirmed engine boundary.
 

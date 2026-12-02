@@ -57,5 +57,33 @@
       "maghrib": "16:36:56",
       "islamicMidnight": "22:35:57"
     }
+  },
+  {
+    "city": "Ahvaz",
+    "date": "2026-12-02",
+    "persianDate": "1405-09-11",
+    "timeZone": "Asia/Tehran",
+    "source": "https://ahwaz.irib-news.ir/fa/news/5982356",
+    "expected": {
+      "fajr": "05:33",
+      "sunrise": "06:57",
+      "dhuhr": "12:05",
+      "sunset": "17:12",
+      "maghrib": "17:31",
+      "islamicMidnight": "23:23"
+    }
+  },
+  {
+    "city": "Qom",
+    "date": "2026-12-02",
+    "persianDate": "1405-09-11",
+    "timeZone": "Asia/Tehran",
+    "source": "https://qom.irib-news.ir/fa/news/5982291",
+    "expected": {
+      "fajr": "05:28",
+      "sunrise": "06:56",
+      "dhuhr": "11:56",
+      "maghrib": "17:15"
+    }
   }
 ]
