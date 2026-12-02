@@ -1,0 +1,61 @@
+[
+  {
+    "city": "Mashhad",
+    "date": "2025-02-15",
+    "persianDate": "1403-11-27",
+    "timeZone": "Asia/Tehran",
+    "source": "https://t.me/khriribnews/160665",
+    "expected": {
+      "fajr": "04:54",
+      "sunrise": "06:19",
+      "dhuhr": "11:46",
+      "sunset": "17:13",
+      "maghrib": "17:31",
+      "islamicMidnight": "23:03"
+    }
+  },
+  {
+    "city": "Ahvaz",
+    "date": "2025-05-31",
+    "persianDate": "1404-03-10",
+    "timeZone": "Asia/Tehran",
+    "source": "https://t.me/iribnews_khouzestan/86442",
+    "expected": {
+      "fajr": "03:37",
+      "sunrise": "05:12",
+      "dhuhr": "12:13",
+      "sunset": "19:14",
+      "maghrib": "19:34",
+      "islamicMidnight": "23:26"
+    }
+  },
+  {
+    "city": "Mashhad",
+    "date": "2026-08-30",
+    "persianDate": "1405-06-08",
+    "timeZone": "Asia/Tehran",
+    "source": "https://t.me/khriribnews/191176",
+    "expected": {
+      "fajr": "03:33",
+      "sunrise": "05:01",
+      "dhuhr": "11:32",
+      "sunset": "18:03",
+      "maghrib": "18:21"
+    }
+  },
+  {
+    "city": "Mashhad",
+    "date": "2026-12-02",
+    "persianDate": "1405-09-11",
+    "timeZone": "Asia/Tehran",
+    "source": "https://t.me/khriribnews/196856",
+    "expected": {
+      "fajr": "04:55:18",
+      "sunrise": "06:24:58",
+      "dhuhr": "11:20:54",
+      "sunset": "16:16:36",
+      "maghrib": "16:36:56",
+      "islamicMidnight": "22:35:57"
+    }
+  }
+]

@@ -9,6 +9,8 @@
 
 ### Documentation
 
+- Added four offline reference cases with 23 published event times for Mashhad and Ahvaz, retaining the precision of the regional IRIB channel posts.
+
 - Recorded the owner's requirement to match IRIB announcements at their published precision and documented the provenance of two Qom bulletin leads.
 
 - Compared candidate definitions for all eight events and recorded a published five-event Tehran comparison and a cross-date midnight arithmetic example.

@@ -38,3 +38,15 @@ The approved comparison uses the local clock value IRIB announces for the named 
 The IRIB Qom index lists a local timetable for 11 Azar 1405 (2026-12-02), article 5982291. The index verified the city and date. The article body could not be retrieved during this review, so no numerical values from that bulletin have been entered. [IRIB Qom](https://qom.irib-news.ir/) · [Dated bulletin](https://qom.irib-news.ir/fa/news/5982291/تقویم-و-اوقات-شرعی-چهارشنبه-11-آذر-1405-به-افق-قم)
 
 A syndicated copy attributed to IRIB Qom for 15 Shahrivar 1405 (2026-09-06, Asia/Tehran) gives Fajr 04:18, sunrise 05:43, Dhuhr 12:05 and Maghrib 18:44. The copy supplies no sunset, Asr, Isha or midnight value. Verify the four figures against the original before using them in acceptance tests. Collect original bulletins for additional cities and seasons. [Syndicated bulletin](https://wona.ir/news/29f0w9dwtc/تقویم-و-اوقات-شرعی-یکشنبه-15-شهریور-1405-به-افق-قم)
+## Offline reference cases from regional IRIB news channels
+
+The [reference data](tests/Miqat.Tests/ReferenceData/irib-prayer-times.json) contains the local civil date printed in each bulletin. When a post says “tomorrow”, the fixture uses the announced date. Each expected value preserves the published precision. An absent key means the bulletin supplied no comparison value. Coordinates, horizon assumptions and rounding algorithms are unspecified in these posts.
+
+| City | Persian calendar date | Published coverage | Original channel post |
+| --- | --- | --- | --- |
+| Mashhad | 27 Bahman 1403 | Six events to the minute | [Razavi Khorasan](https://t.me/khriribnews/160665) |
+| Ahvaz | 10 Khordad 1404 | Six events to the minute | [Khuzestan](https://t.me/iribnews_khouzestan/86442) |
+| Mashhad | 8 Shahrivar 1405 | Five events to the minute, ending with Maghrib | [Razavi Khorasan](https://t.me/khriribnews/191176) |
+| Mashhad | 11 Azar 1405 | Six events to the second | [Razavi Khorasan](https://t.me/khriribnews/196856) |
+
+These are regional channel publications. The evidence establishes the times printed in each bulletin. The exact instant of audio playback on air was outside this review. All four posts omit separate Asr and Isha times. The Ahvaz bulletin labels its last entry «نیمه شب», while the other six-event posts explicitly use «نیمه شب شرعی».
