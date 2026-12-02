@@ -22,6 +22,7 @@
 - [x] Compare candidate definitions for all eight events and record a dated five-event Tehran example in [RESEARCH.md](RESEARCH.md).
 - [x] Record IRIB announcements as the owner's accuracy reference.
 - [x] Transcribe dated regional bulletins from two cities across four seasons at their published precision.
+- [x] Compare four known conventions using a common solar model and quantify the remaining discrepancies.
 - [ ] Compare the future engine with every published value in the [IRIB reference cases](tests/Miqat.Tests/ReferenceData/irib-prayer-times.json).
 
 - [ ] Validate the exact astronomical definition and method for each of the eight confirmed events.

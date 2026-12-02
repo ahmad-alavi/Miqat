@@ -50,3 +50,20 @@ The [reference data](tests/Miqat.Tests/ReferenceData/irib-prayer-times.json) con
 | Mashhad | 11 Azar 1405 | Six events to the second | [Razavi Khorasan](https://t.me/khriribnews/196856) |
 
 These are regional channel publications. The evidence establishes the times printed in each bulletin. The exact instant of audio playback on air was outside this review. All four posts omit separate Asr and Isha times. The Ahvaz bulletin labels its last entry «نیمه شب», while the other six-event posts explicitly use «نیمه شب شرعی».
+
+### Which convention best reproduces the bulletins?
+
+Among four published conventions, the Tehran profile has the lowest mean absolute error across the eight Fajr and Maghrib observations and across all 23 values. Fajr and Maghrib distinguish the profiles directly. Sunrise, solar noon and sunset use identical calculations in this experiment.
+
+| Profile | Fajr error (min) | Maghrib error (min) | Combined Fajr and Maghrib error (min) | All events error (min) | Exact at published precision |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Tehran | 0.26 | 0.25 | 0.26 | 0.23 | 19/23 |
+| Jafari (Qom) | 9.27 | 2.57 | 5.92 | 2.76 | 11/23 |
+| Muslim World League | 1.59 | 19.19 | 10.39 | 9.57 | 11/23 |
+| ISNA | 14.66 | 19.19 | 16.93 | 11.84 | 11/23 |
+
+Run `node research/compare-bulletins.mjs` from the repository root to reproduce both tables with no package installation. Each event has equal weight. The error columns compare unrounded estimates with the printed clock times. Exact matches round predictions to the nearest unit printed in that bulletin. The Tehran profile matched all 17 minute-level entries. For the six Mashhad values on 2026-12-02 it matched Dhuhr and sunset to the second. Its signed errors on the other four were +1 s for Fajr, +2 s for sunrise, −10 s for Maghrib and +24 s for midnight.
+
+The comparison uses solar coordinates evaluated at each event, UTC+03:30 and a level horizon with a sunrise/sunset depression of 0.833°. City coordinates are 36.29807° N, 59.60567° E for Mashhad and 31.31901° N, 48.68420° E for Ahvaz. All profiles use the same positions and solar model, with no fitted offsets. Profile-specific inputs are the Fajr and Maghrib depressions and the midnight endpoint. The Tehran candidate uses 17.7° at dawn, 4.5° at Maghrib and the following dawn for midnight. [Convention definitions](https://praytimes.org/docs/methods) · [Solar equations](https://praytimes.org/docs/calculation) · [Mashhad coordinates](https://www.geonames.org/124665/mashhad.html) · [Ahvaz coordinates](https://www.geonames.org/144448/ahvaz.html)
+
+This comparison supports Tehran as the first candidate for further validation. The publisher's exact coordinates, rounding and internal algorithm remain unknown. Three of the four dates come from Mashhad. Replicate on additional cities before generalizing, and seek separate evidence for Asr and Isha.

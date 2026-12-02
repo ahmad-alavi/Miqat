@@ -10,6 +10,8 @@ The portability milestone added local handoff and recovery instructions. Verific
 
 ## Known issues and open work
 
+The Tehran candidate matched all 17 minute-level values and two of six second-level values in the offline comparison. Its largest discrepancy after rounding was 24 seconds for Mashhad midnight. The comparison tool is a standalone research script.
+
 Four regional IRIB channel bulletins provide 23 offline reference values for Mashhad and Ahvaz across four seasons. One bulletin reports seconds. The future engine still needs comparison with these cases. Asr and Isha have no separate values in the four bulletins. See [RESEARCH.md](RESEARCH.md).
 
 Git previously reported a repository ownership mismatch when commands ran under a different Windows account. In an owner-verified checkout, a command-scoped exception such as `git -c safe.directory=D:/Projects/Miqat status` works without a global configuration change.

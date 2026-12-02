@@ -18,4 +18,5 @@ The owner approved eight displayed events, individually configurable playback an
 
 1. From the repository root, follow [BUILD.md](BUILD.md) to restore and build the solution. Run `dotnet test Miqat.slnx --no-build`. The current smoke test checks that the test host can load Core.
 2. Review [TASKS.md](TASKS.md) for the remaining calculation, location, time-zone, playback and design questions.
+   Reproduce the four-profile comparison with `node research/compare-bulletins.mjs`. Its second table identifies the four Tehran discrepancies to investigate. The .NET build and test commands are independent of Node.
 3. Use the [IRIB reference data](tests/Miqat.Tests/ReferenceData/irib-prayer-times.json) for the recorded cities and dates. To reproduce the published results, establish the reference coordinates and publisher rounding behavior. Resolve separate Asr and Isha values with the owner if evidence is missing. Obtain authorization before implementing the engine.

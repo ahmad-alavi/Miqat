@@ -29,6 +29,8 @@ Miqat must be transferable at every stage to another OpenAI account, AI provider
 
 ## Proposed
 
+Use the Tehran profile as the first candidate for validating the offline engine. It ranked closest on the four archived IRIB bulletins. The confirmed accuracy target is the IRIB announcement for the selected city and date. See [the numerical comparison](RESEARCH.md#which-convention-best-reproduces-the-bulletins).
+
 WPF and MVVM are proposed for future Windows UI development. The component responsibilities in [ARCHITECTURE.md](ARCHITECTURE.md) are proposed within the confirmed engine boundary.
 
 ## Open
