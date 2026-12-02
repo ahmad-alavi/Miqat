@@ -92,3 +92,24 @@ for (const profile of profiles) {
 }
 console.table(results);
 console.table(tehranMismatches);
+
+// Keep the original multi-event benchmark separate from the targeted midnight study.
+const additional = JSON.parse(readFileSync(new URL('./additional-midnights.json', import.meta.url), 'utf8'));
+const midnightCases = cases.filter(row => row.expected.islamicMidnight).map(row => ({
+  city: row.city, date: row.date, midnight: row.expected.islamicMidnight,
+})).concat(additional);
+const midnightResults = midnightCases.map(row => {
+  const city = cities.find(candidate => candidate.name === row.city);
+  const day = (Date.parse(row.date + 'T00:00:00Z') - Date.UTC(2000, 0, 1, 12)) / 86400000;
+  const profile = profiles.find(candidate => candidate.name === 'Tehran');
+  const today = dayEvents(day, city.latitude, city.longitude, profile);
+  const tomorrow = dayEvents(day + 1, city.latitude, city.longitude, profile);
+  const scale = row.midnight.length === 5 ? 1 : 60;
+  function residual(dawn) {
+    const midpoint = ((today.sunset + 1440 + dawn) / 2) % 1440;
+    return Math.round(midpoint * scale) - Math.round(clockMinutes(row.midnight) * scale);
+  }
+  return { city: row.city, date: row.date, announced: row.midnight, unit: scale === 1 ? 'min' : 's',
+    nextDawn: residual(tomorrow.fajr), repeatedClock: residual(today.fajr) };
+});
+console.table(midnightResults);

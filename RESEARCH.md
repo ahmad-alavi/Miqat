@@ -48,7 +48,14 @@ With nearest-minute rounding, repeating the form's same-date Fajr agrees on six 
 
 The falling-dawn series supports the same-date hypothesis for these regional announcements at minute precision. Regional seconds for this series remain unavailable. For a production change, evaluate the candidate against the full corpus, including the 27 Bahman Mashhad case and other cities, to identify regressions before selecting a rule.
 
+### Combined midnight comparison with Miqat coordinates
+
+Run `node research/compare-bulletins.mjs` to print the signed difference for both endpoint rules on 14 distinct city/date pairs. The last table uses four published midnights from the original fixtures and ten [additional regional observations](research/additional-midnights.json). The comparison uses the unrounded Tehran-profile model for both rules and rounds each result once to the bulletin's precision.
+
+The current next-dawn rule matches 4/14 exactly. The repeated-clock candidate matches 9/14. For the twelve Mashhad observations the exact counts are 2 and 8 respectively. On the other four Mashhad observations the candidate runs one second late. For the two Ahvaz observations the current rule matches both. The candidate matches the May bulletin but gives 23:22 on 11 Azar, one minute earlier than the published 23:23. A nationwide switch would introduce that regression. The sample contains no published midnight for Tehran or Qom.
+
 ## City data for offline selection
+
 
 
 

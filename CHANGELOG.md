@@ -15,6 +15,8 @@
 
 ### Documentation
 
+- Made the 14-case midnight comparison reproducible offline and identified the one-minute Ahvaz regression from a nationwide endpoint change.
+
 - Added a six-day falling-dawn comparison from the Mashhad regional channel, including daily web-form inputs and the observed console discrepancy on five days.
 
 - Compared sunset, Fajr and midnight across five consecutive second-precision Mashhad regional bulletins and recorded the exceptional 10 Azar result.
