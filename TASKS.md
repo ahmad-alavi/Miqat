@@ -26,6 +26,8 @@
 - [x] Implement the authorized six-event C# engine and offline console city/date selection.
 - [x] Compare all 33 published values in the [IRIB reference cases](tests/Miqat.Tests/ReferenceData/irib-prayer-times.json) in xUnit.
 - [ ] Resolve the four Mashhad second-level residuals recorded in [STATUS.md](STATUS.md).
+- [x] Compare same-date and following-date Fajr for the four regional midnight observations using consecutive dates from the IRIB web form.
+- [ ] Find consecutive Mashhad regional bulletins at second precision to distinguish the two midnight conventions within the same publication.
 
 - [ ] Validate the exact astronomical definition and method for each of the eight confirmed events.
 - [ ] Agree on the calculation method, rounding rules and expected results for representative dates and locations.

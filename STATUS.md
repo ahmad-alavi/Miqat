@@ -12,6 +12,8 @@ The portability milestone added local handoff and recovery instructions. Verific
 
 ## Known issues and open work
 
+The [midnight investigation](RESEARCH.md#investigating-the-24-second-mashhad-midnight-discrepancy) reproduced the Mashhad bulletin's 22:35:57 from its own sunset and same-date Fajr clock reading. Cross-checks against the IRIB city/date form show that applying this convention across all cities would lose existing minute-level agreement in two comparisons using the form's inputs. The engine continues to use next-day dawn.
+
 The offline research city sample covers Tehran, Mashhad, Ahvaz and Qom. The solution built with zero warnings and errors and the infrastructure test passed. The desktop city selector is pending.
 
 The Tehran candidate matched all 27 minute-level values and two of six second-level values in the offline comparison. Its largest discrepancy after rounding was 24 seconds for Mashhad midnight. The comparison tool is a standalone research script.

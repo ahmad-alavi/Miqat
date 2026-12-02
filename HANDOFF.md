@@ -16,6 +16,8 @@ The owner approved eight displayed events, individually configurable playback an
 
 ## Verify and resume
 
+For the Mashhad midnight residual, start with the [four-case endpoint comparison](RESEARCH.md#investigating-the-24-second-mashhad-midnight-discrepancy). Seek consecutive second-precision bulletins from the same regional publisher before revising a general calculation rule.
+
 1. From the repository root, follow [BUILD.md](BUILD.md) to restore and build the solution. Run `dotnet test Miqat.slnx --no-build`. The current smoke test checks that the test host can load Core.
 2. Review [TASKS.md](TASKS.md) for the remaining calculation, location, time-zone, playback and design questions.
    Reproduce the four-profile comparison with `node research/compare-bulletins.mjs`. Its second table identifies the four Tehran discrepancies to investigate. The .NET build and test commands are independent of Node.

@@ -1,5 +1,20 @@
 # Research and assumptions
 
+## Investigating the 24-second Mashhad midnight discrepancy
+
+On 2026-12-02 we compared the regional bulletins with the public IRIB News prayer form. Its city/date table publishes five events to seconds, ending at Maghrib. Midnight in the table below is transcribed from the regional bulletin. Both candidate midpoints are our calculations using the public form's sunset and Fajr. For the first candidate, carry the selected day's Fajr clock reading forward 24 hours. For the second, look up the following day's Fajr. All four nights keep the same UTC offset. [IRIB city/date form](https://www.irib-news.ir/fa/prayer)
+
+| City and civil date | Form sunset | Form Fajr on date | Form Fajr next day | Midpoint using same clock time | Midpoint using next dawn | Regional midnight |
+| --- | --- | --- | --- | --- | --- | --- |
+| Mashhad, 27 Bahman 1403 | 17:12:58 | 04:54:04 | 04:53:02 | 23:03:31 | 23:03:00 | [23:03](https://t.me/khriribnews/160665) |
+| Ahvaz, 10 Khordad 1404 | 19:14:11 | 03:37:33 | 03:37:04 | 23:25:52 | 23:25:37.5 | [23:26](https://t.me/iribnews_khouzestan/86442) |
+| Mashhad, 11 Azar 1405 | 16:16:40 | 04:55:13 | 04:56:00 | 22:35:56.5 | 22:36:20 | [22:35:57](https://t.me/khriribnews/196856) |
+| Ahvaz, 11 Azar 1405 | 17:12:18 | 05:32:40 | 05:33:23 | 23:22:29 | 23:22:50.5 | [23:23](https://ahwaz.irib-news.ir/fa/news/5982356) |
+
+Using only numbers in the Mashhad 11 Azar regional bulletin, the interval from sunset at 16:16:36 to a repeated Fajr clock reading of 04:55:18 is 12:38:42. Half that interval after sunset is 22:35:57, exactly the printed midnight. The actual next day's Fajr in the web form is 47 seconds later than its Fajr on 11 Azar, moving its midpoint by 23.5 seconds. The web form and regional bulletin themselves differ by several seconds for the same events. These observations explain the size of the residual without establishing the broadcaster's internal algorithm.
+
+Assuming nearest-unit publication, next-day dawn agrees with the regional minute in Mashhad in Bahman and Ahvaz in Azar, while the repeated clock time misses by a minute in both. Both conventions agree to the minute in Ahvaz in Khordad. Seconds from the web form and rounded regional minutes come from different publications, so the comparisons are sensitive to source and rounding. Retain the current next-dawn engine and all four known residuals. The next discriminating evidence would be paired regional bulletins at second precision for consecutive dates in Mashhad, ideally in a season when dawn moves earlier.
+
 ## City data for offline selection
 
 On 2026-12-02 the project collected a [four-city research sample](research/iranian-city-sample.json) for the places covered by the comparison material. Each record includes a GeoNames identifier, coordinates, a named time zone and Persian city and province labels. The bulletin comparison reads these coordinates locally. The source pages list Asia/Tehran for all four cities. The actual coordinates used by IRIB are still unknown. [Tehran](https://www.geonames.org/112931/tehran.html) · [Mashhad](https://www.geonames.org/124665/mashhad.html) · [Ahvaz](https://www.geonames.org/144448/ahvaz.html) · [Qom](https://www.geonames.org/119208/qom.html)
