@@ -13,7 +13,8 @@
 | The product owner owns UI and visual design decisions. | Record approved design direction in [DESIGN.md](DESIGN.md). |
 | Use local Git version control with `main` as the initial branch. | Track documentation and exclude generated .NET and IDE files. |
 | Use C#, .NET 10 and xUnit for the infrastructure phase. | Core, Services, Console and Tests share one solution. Services, Console and Tests each reference only Core among the projects. |
-| Limit this phase to scaffolding and infrastructure verification. | Calculation algorithms and application features require further authorization. |
+| The initial phase covered scaffolding and infrastructure verification. | Further features require separate authorization. |
+| On 2026-12-02 the owner authorized an offline six-event C# engine and console selection of city and date. | Implement the six events with reference data using the Tehran profile. Asr and Isha remain open for the full eight-event product. |
 
 ## Permanent, confirmed portability policy
 

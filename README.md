@@ -4,6 +4,8 @@ Miqat is an offline Persian Windows prayer-time and Adhan project. The current e
 
 ## Local documentation
 
+The developer console calculates six local prayer-related times offline for Tehran, Mashhad, Qom and Ahvaz. Run `dotnet run --project src/Miqat.Console -- Mashhad 2026-12-02` or follow the [interactive and Persian-date examples](BUILD.md).
+
 | Question | Primary reference |
 | --- | --- |
 | What is the project for? | [Project scope](PROJECT.md) |

@@ -1,8 +1,10 @@
 # Project status
 
-The solution and test infrastructure are complete. [Miqat.slnx](Miqat.slnx) builds two libraries, a developer console and an xUnit project. Core and Services are reserved for future implementation. The console prints a readiness message. There is no prayer-time algorithm, playback implementation or desktop UI.
+[Miqat.slnx](Miqat.slnx) builds the offline C# calculation engine and its developer console. The console accepts Gregorian or Solar Hijri dates and any of four bundled Iranian cities. It prints Fajr, sunrise, Dhuhr, sunset, Maghrib and Islamic midnight. Separate Asr and Isha definitions, desktop UI and playback remain open.
 
 ## Verified baseline
+
+On 2026-12-02 the six-event milestone built with zero warnings and errors and passed all four xUnit cases. The tests compared all 33 archived bulletin entries, reproduced the four known second-level differences, and checked midnight across dates. Console checks covered four cities, city identifiers, both calendars, Persian digits, minute and second output, and invalid input.
 
 At source commit `262fe2c`, SDK 10.0.404 restored all four projects and built them with zero warnings and errors. The test host loaded Core successfully (one test passed), and the console ran. Reproduce these checks with [BUILD.md](BUILD.md).
 
@@ -14,7 +16,7 @@ The offline research city sample covers Tehran, Mashhad, Ahvaz and Qom. The solu
 
 The Tehran candidate matched all 27 minute-level values and two of six second-level values in the offline comparison. Its largest discrepancy after rounding was 24 seconds for Mashhad midnight. The comparison tool is a standalone research script.
 
-Six regional IRIB bulletins provide 33 offline reference values for Mashhad, Ahvaz and Qom across four seasons. One bulletin reports seconds. The future engine still needs comparison with these cases. Asr and Isha have no separate values in the six bulletins. See [RESEARCH.md](RESEARCH.md).
+The C# engine matches 29 of 33 published values at bulletin precision. On 2026-12-02 in Mashhad its Fajr was 1 second later, sunrise 2 seconds later, Maghrib 10 seconds earlier and midnight 24 seconds later. All 27 minute-level observations match. Establish the publisher's coordinates and rounding to investigate the residuals. See [RESEARCH.md](RESEARCH.md).
 
 Git previously reported a repository ownership mismatch when commands ran under a different Windows account. In an owner-verified checkout, a command-scoped exception such as `git -c safe.directory=D:/Projects/Miqat status` works without a global configuration change.
 

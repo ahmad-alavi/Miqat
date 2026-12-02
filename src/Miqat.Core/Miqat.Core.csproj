@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <EmbeddedResource Include="../../research/iranian-city-sample.json" LogicalName="Miqat.CityCatalog.json" />
+  </ItemGroup>
+
 </Project>

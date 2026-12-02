@@ -23,7 +23,9 @@
 - [x] Record IRIB announcements as the owner's accuracy reference.
 - [x] Transcribe dated regional bulletins from two cities across four seasons at their published precision.
 - [x] Compare four known conventions using a common solar model and quantify the remaining discrepancies.
-- [ ] Compare the future engine with every published value in the [IRIB reference cases](tests/Miqat.Tests/ReferenceData/irib-prayer-times.json).
+- [x] Implement the authorized six-event C# engine and offline console city/date selection.
+- [x] Compare all 33 published values in the [IRIB reference cases](tests/Miqat.Tests/ReferenceData/irib-prayer-times.json) in xUnit.
+- [ ] Resolve the four Mashhad second-level residuals recorded in [STATUS.md](STATUS.md).
 
 - [ ] Validate the exact astronomical definition and method for each of the eight confirmed events.
 - [ ] Agree on the calculation method, rounding rules and expected results for representative dates and locations.
@@ -33,11 +35,11 @@
 - [ ] Define playback behavior when Windows is asleep or the application is closed at a scheduled time.
 - [ ] Review the proposed WPF and MVVM approach for the desktop UI.
 - [ ] Obtain UI and visual design direction from the product owner.
-- [ ] Obtain authorization for feature implementation.
+- [x] Obtain authorization for the six-event engine and developer console.
 
 ## Proposed acceptance checks for later implementation
 
-- [ ] Compare engine results with the agreed reference cases without loading the UI.
+- [x] Compare the six-event engine with the published reference cases without loading the UI.
 - [ ] Verify on Windows that all eight times appear with the network disconnected.
 - [x] Collect a same-day reference for Mashhad, Ahvaz and Qom on 11 Azar 1405.
 - [ ] Offline, select two supported cities successively for the same date. Check each timetable against that city's reference values and verify that upcoming enabled Adhan events follow the second city's times after the switch.

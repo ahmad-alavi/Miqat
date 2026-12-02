@@ -1,0 +1,61 @@
+using System.Globalization;
+using System.Text.Json;
+using Miqat.Core;
+
+namespace Miqat.Tests;
+
+public class PrayerTimesTests
+{
+    [Fact]
+    public void ReproducesReferenceComparisonIncludingKnownSecondLevelResiduals()
+    {
+        string path = Path.Combine(AppContext.BaseDirectory, "ReferenceData", "irib-prayer-times.json");
+        using var rows = JsonDocument.Parse(File.ReadAllText(path));
+        int compared = 0;
+        var residuals = new Dictionary<string, long>();
+        foreach (var row in rows.RootElement.EnumerateArray())
+        {
+            var city = CityCatalog.Cities.Single(city => city.Name == row.GetProperty("city").GetString());
+            var date = DateOnly.ParseExact(row.GetProperty("date").GetString()!, "yyyy-MM-dd", CultureInfo.InvariantCulture);
+            var times = TehranCalculation.Calculate(city, date);
+            foreach (var entry in row.GetProperty("expected").EnumerateObject())
+            {
+                var result = entry.Name switch
+                {
+                    "fajr" => times.Fajr, "sunrise" => times.Sunrise, "dhuhr" => times.Dhuhr,
+                    "sunset" => times.Sunset, "maghrib" => times.Maghrib,
+                    "islamicMidnight" => times.IslamicMidnight,
+                    _ => throw new InvalidDataException(entry.Name)
+                };
+                string printed = entry.Value.GetString()!;
+                long unit = printed.Length == 5 ? TimeSpan.TicksPerMinute : TimeSpan.TicksPerSecond;
+                var expected = TimeOnly.ParseExact(printed, printed.Length == 5 ? "HH:mm" : "HH:mm:ss", CultureInfo.InvariantCulture);
+                Assert.Equal(date, DateOnly.FromDateTime(result.DateTime));
+                long difference = (result.TimeOfDay.Ticks + unit / 2) / unit - expected.Ticks / unit;
+                if (difference != 0)
+                    residuals.Add($"{city.Name}/{row.GetProperty("date").GetString()}/{entry.Name}", difference);
+                compared++;
+            }
+        }
+        Assert.Equal(33, compared);
+        Assert.Equal(4, residuals.Count);
+        Assert.Equal(1L, residuals["Mashhad/2026-12-02/fajr"]);
+        Assert.Equal(2L, residuals["Mashhad/2026-12-02/sunrise"]);
+        Assert.Equal(-10L, residuals["Mashhad/2026-12-02/maghrib"]);
+        Assert.Equal(24L, residuals["Mashhad/2026-12-02/islamicMidnight"]);
+    }
+
+    [Theory]
+    [InlineData(2026, 12, 31)]
+    [InlineData(2020, 6, 21)]
+    public void MidnightUsesElapsedTimeUntilNextDaysDawn(int year, int month, int day)
+    {
+        var tehran = CityCatalog.Cities.Single(c => c.Name == "Tehran");
+        var date = new DateOnly(year, month, day);
+        var times = TehranCalculation.Calculate(tehran, date);
+        var next = TehranCalculation.Calculate(tehran, date.AddDays(1));
+        Assert.Equal(times.Sunset + (next.Fajr - times.Sunset) / 2, times.IslamicMidnight);
+        var zone = TimeZoneInfo.FindSystemTimeZoneById(tehran.TimeZone);
+        Assert.Equal(zone.GetUtcOffset(times.Dhuhr), times.Dhuhr.Offset);
+    }
+}

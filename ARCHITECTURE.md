@@ -10,10 +10,10 @@ The astronomical calculation engine must be independent of the UI. Its planned o
 
 | Project | Responsibility | Project references |
 | --- | --- | --- |
-| `src/Miqat.Core` | Independent library reserved for astronomical calculations. | None |
+| `src/Miqat.Core` | Tehran-profile solar calculations, six dated event instants and embedded offline city data. | None |
 | `src/Miqat.Services` | Library reserved for scheduling, audio playback and settings. | Miqat.Core |
-| `src/Miqat.Console` | Command-line entry point for exercising future calculations. | Miqat.Core |
-| `tests/Miqat.Tests` | xUnit tests. The infrastructure test loads the Core assembly in the test host. | Miqat.Core |
+| `src/Miqat.Console` | City and calendar input, local-time formatting and rounding. | Miqat.Core |
+| `tests/Miqat.Tests` | xUnit infrastructure, bulletin comparison and cross-date midnight checks. | Miqat.Core |
 
 Core uses only the .NET base framework. It has no GUI, network or audio dependencies. WPF and MVVM are proposed for a future desktop project.
 

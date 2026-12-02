@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Offline calculations
+
+- Implemented Fajr, sunrise, Dhuhr, sunset, Maghrib and Islamic midnight with dated, zone-aware results in C#.
+- Added console city selection and Gregorian and Solar Hijri date input using the four embedded GeoNames records.
+- Compared all 33 IRIB observations in xUnit and recorded the four known residuals at second precision.
+
 ### Programming infrastructure
 
 - Added the .NET 10 solution with Core and Services libraries, a console entry point and an xUnit test project.
