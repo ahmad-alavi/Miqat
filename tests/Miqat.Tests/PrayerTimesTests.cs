@@ -38,11 +38,43 @@ public class PrayerTimesTests
             }
         }
         Assert.Equal(33, compared);
-        Assert.Equal(4, residuals.Count);
+        Assert.Equal(3, residuals.Count);
         Assert.Equal(1L, residuals["Mashhad/2026-12-02/fajr"]);
         Assert.Equal(2L, residuals["Mashhad/2026-12-02/sunrise"]);
         Assert.Equal(-10L, residuals["Mashhad/2026-12-02/maghrib"]);
-        Assert.Equal(24L, residuals["Mashhad/2026-12-02/islamicMidnight"]);
+    }
+
+    [Theory]
+    [InlineData(2026, 12, 31)]
+    [InlineData(2020, 3, 20)]
+    public void MashhadRepeatsTheLocalFajrClockOnTheFollowingDate(int year, int month, int day)
+    {
+        var city = CityCatalog.Cities.Single(c => c.Name == "Mashhad");
+        var date = new DateOnly(year, month, day);
+        var times = TehranCalculation.Calculate(city, date);
+        var endpoint = times.IslamicMidnight + (times.IslamicMidnight - times.Sunset);
+        var local = TimeZoneInfo.ConvertTime(endpoint, TimeZoneInfo.FindSystemTimeZoneById(city.TimeZone));
+        Assert.Equal(date.AddDays(1), DateOnly.FromDateTime(local.DateTime));
+        Assert.InRange(Math.Abs((local.TimeOfDay - times.Fajr.TimeOfDay).Ticks), 0L, 1L);
+    }
+
+    [Fact]
+    public void AdditionalMashhadBulletinsMatchWithinTheObservedPrecision()
+    {
+        string path = Path.Combine(AppContext.BaseDirectory, "ReferenceData", "additional-midnights.json");
+        using var rows = JsonDocument.Parse(File.ReadAllText(path));
+        foreach (var row in rows.RootElement.EnumerateArray())
+        {
+            var city = CityCatalog.Cities.Single(c => c.Name == row.GetProperty("city").GetString());
+            var date = DateOnly.ParseExact(row.GetProperty("date").GetString()!, "yyyy-MM-dd", CultureInfo.InvariantCulture);
+            string printed = row.GetProperty("midnight").GetString()!;
+            var result = TehranCalculation.Calculate(city, date).IslamicMidnight;
+            var expected = TimeOnly.Parse(printed, CultureInfo.InvariantCulture);
+            long unit = printed.Length == 5 ? TimeSpan.TicksPerMinute : TimeSpan.TicksPerSecond;
+            long difference = (result.TimeOfDay.Ticks + unit / 2) / unit - expected.Ticks / unit;
+            Assert.Equal(date, DateOnly.FromDateTime(result.DateTime));
+            Assert.InRange(Math.Abs(difference), 0L, printed.Length == 5 ? 0L : 1L);
+        }
     }
 
     [Theory]

@@ -25,7 +25,8 @@
 - [x] Compare four known conventions using a common solar model and quantify the remaining discrepancies.
 - [x] Implement the authorized six-event C# engine and offline console city/date selection.
 - [x] Compare all 33 published values in the [IRIB reference cases](tests/Miqat.Tests/ReferenceData/irib-prayer-times.json) in xUnit.
-- [ ] Resolve the four Mashhad second-level residuals recorded in [STATUS.md](STATUS.md).
+- [ ] Investigate the three remaining Mashhad differences in the original reference set and four one-second differences in the additional midnight series.
+- [x] Apply the approved Mashhad midnight rule and check all 14 published midnight observations.
 - [x] Compare same-date and following-date Fajr for the four regional midnight observations using consecutive dates from the IRIB web form.
 - [x] Compare five consecutive second-precision Mashhad bulletins from the same regional channel, including four complete next-dawn pairs.
 - [ ] Check whether the same-date Fajr pattern persists in a second-precision regional series when dawn moves earlier.

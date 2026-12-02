@@ -16,6 +16,7 @@
   <ItemGroup>
     <Using Include="Xunit" />
     <None Update="ReferenceData/irib-prayer-times.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../research/additional-midnights.json" Link="ReferenceData/additional-midnights.json" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
   <ItemGroup>

@@ -13,7 +13,7 @@ On 2026-12-02 we compared the regional bulletins with the public IRIB News praye
 
 Using only numbers in the Mashhad 11 Azar regional bulletin, the interval from sunset at 16:16:36 to a repeated Fajr clock reading of 04:55:18 is 12:38:42. Half that interval after sunset is 22:35:57, exactly the printed midnight. The actual next day's Fajr in the web form is 47 seconds later than its Fajr on 11 Azar, moving its midpoint by 23.5 seconds. The web form and regional bulletin themselves differ by several seconds for the same events. These observations explain the size of the residual without establishing the broadcaster's internal algorithm.
 
-Assuming nearest-unit publication, next-day dawn agrees with the regional minute in Mashhad in Bahman and Ahvaz in Azar, while the repeated clock time misses by a minute in both. Both conventions agree to the minute in Ahvaz in Khordad. Seconds from the web form and rounded regional minutes come from different publications, so the comparisons are sensitive to source and rounding. Retain the current next-dawn engine and all four known residuals. The next discriminating evidence would be paired regional bulletins at second precision for consecutive dates in Mashhad, ideally in a season when dawn moves earlier.
+Assuming nearest-unit publication, next-day dawn agrees with the regional minute in Mashhad in Bahman and Ahvaz in Azar, while the repeated clock time misses by a minute in both. Both conventions agree to the minute in Ahvaz in Khordad. Seconds from the web form and rounded regional minutes come from different publications, so the comparisons are sensitive to source and rounding. At this stage the engine still used next-day dawn everywhere. The next discriminating evidence would be paired regional bulletins at second precision for consecutive dates in Mashhad, ideally in a season when dawn moves earlier.
 
 ### Consecutive Mashhad regional bulletins
 
@@ -44,7 +44,7 @@ Six consecutive Mashhad bulletins from the regional IRIB Eitaa channel, 3–8 Es
 | [7 Esfand](https://eitaa.com/khriribnews/36642) | 04:42 | 17:23 | 23:03 | 17:22:50 | 04:42:46 | 04:41:31 | 23:02:48 | 23:02:10.5 |
 | [8 Esfand](https://eitaa.com/khriribnews/36695) | 04:41 | 17:24 | 23:03 | 17:23:48 | 04:41:31 | 04:40:16 | 23:02:39.5 | 23:02:02 |
 
-With nearest-minute rounding, repeating the form's same-date Fajr agrees on six days and the following form Fajr on two. With Miqat's own inputs the same-date candidate agrees on all six. To reproduce the latter, run the console with Mashhad, dates sh:1404-12-03 through sh:1404-12-08, and --seconds, then average the printed Fajr and sunset as above. The production console's default midnight agrees only on 3 Esfand. It displays 23:02 on each of the five following dates. These are six additional observations outside the original 33-value regression fixture.
+With nearest-minute rounding, repeating the form's same-date Fajr agrees on six days and the following form Fajr on two. With Miqat's own inputs the same-date candidate agrees on all six. To reproduce the latter, run the console with Mashhad, dates sh:1404-12-03 through sh:1404-12-08, and --seconds, then average the printed Fajr and sunset as above. Before the Mashhad change, the console agreed only on 3 Esfand. It displayed 23:02 on each of the five following dates. These are six additional observations outside the original 33-value regression fixture.
 
 The falling-dawn series supports the same-date hypothesis for these regional announcements at minute precision. Regional seconds for this series remain unavailable. For a production change, evaluate the candidate against the full corpus, including the 27 Bahman Mashhad case and other cities, to identify regressions before selecting a rule.
 
@@ -52,7 +52,9 @@ The falling-dawn series supports the same-date hypothesis for these regional ann
 
 Run `node research/compare-bulletins.mjs` to print the signed difference for both endpoint rules on 14 distinct city/date pairs. The last table uses four published midnights from the original fixtures and ten [additional regional observations](research/additional-midnights.json). The comparison uses the unrounded Tehran-profile model for both rules and rounds each result once to the bulletin's precision.
 
-The current next-dawn rule matches 4/14 exactly. The repeated-clock candidate matches 9/14. For the twelve Mashhad observations the exact counts are 2 and 8 respectively. On the other four Mashhad observations the candidate runs one second late. For the two Ahvaz observations the current rule matches both. The candidate matches the May bulletin but gives 23:22 on 11 Azar, one minute earlier than the published 23:23. A nationwide switch would introduce that regression. The sample contains no published midnight for Tehran or Qom.
+The uniform next-dawn baseline matches 4/14 exactly. The repeated-clock candidate matches 9/14. For the twelve Mashhad observations the exact counts are 2 and 8 respectively. On the other four Mashhad observations the candidate runs one second late. For the two Ahvaz observations the next-dawn rule matches both. The candidate matches the May bulletin but gives 23:22 on 11 Azar, one minute earlier than the published 23:23. A nationwide switch would introduce that regression. The sample contains no published midnight for Tehran or Qom.
+
+The approved city-specific C# rule matches 10 of these 14 observations at their published precision. The four remaining differences are each one second late in Mashhad. This measures agreement with the sampled bulletins. The broadcaster's internal algorithm remains unverified.
 
 ## City data for offline selection
 

@@ -13,6 +13,7 @@ Miqat is an offline Persian Windows application that displays prayer-related tim
 | Playback settings | Allow the user to configure playback for each of the eight times. |
 | Language and platform | Provide a Persian-language application for Windows. |
 | Design authority | The product owner decides the UI and visual design. |
+| Islamic midnight in Mashhad | Use the midpoint from local sunset to the same date's Fajr clock reading on the following local date. Use the actual following dawn for other cities. |
 
 ## Confirmed display events and playback defaults
 

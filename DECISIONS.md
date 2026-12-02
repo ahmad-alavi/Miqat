@@ -15,6 +15,7 @@
 | Use C#, .NET 10 and xUnit for the infrastructure phase. | Core, Services, Console and Tests share one solution. Services, Console and Tests each reference only Core among the projects. |
 | The initial phase covered scaffolding and infrastructure verification. | Further features require separate authorization. |
 | On 2026-12-02 the owner authorized an offline six-event C# engine and console selection of city and date. | Implement the six events with reference data using the Tehran profile. Asr and Isha remain open for the full eight-event product. |
+| On 2026-12-02 the owner approved the Mashhad midnight rule. | For Mashhad, use the midpoint from sunset to the selected day's Fajr clock time on the next local date. Other cities use the following day's calculated Fajr. |
 
 ## Permanent, confirmed portability policy
 
@@ -39,9 +40,9 @@ WPF and MVVM are proposed for future Windows UI development. The component respo
 
 ## Open
 
-The combined regression check favors the repeated-clock candidate in Mashhad and identifies a one-minute loss of accuracy in Ahvaz. A city-specific implementation remains a proposal for the owner.
+The combined regression check documents the evidence for the approved Mashhad exception and the one-minute loss of accuracy that applying it in Ahvaz would cause.
 
-The broadcaster's general midnight convention remains open. Repeating the same-date Fajr time best explains the [7–11 Azar Mashhad series](RESEARCH.md#consecutive-mashhad-regional-bulletins). Its applicability across seasons and cities remains unverified. The engine uses the following day's dawn.
+The broadcaster's general midnight convention remains open. The regional observations support a city-specific choice in Miqat.
 
 The [calculation reference review](RESEARCH.md) records candidate methods for reproducing IRIB times. Separate Asr and Isha values await evidence or an explicit owner decision on their meaning where the broadcaster supplies none.
 

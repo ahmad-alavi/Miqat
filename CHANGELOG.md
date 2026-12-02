@@ -4,6 +4,8 @@
 
 ### Offline calculations
 
+- Applied the approved Mashhad midnight rule and verified ten additional published midnights. The engine now matches 30 of the original 33 reference values.
+
 - Implemented Fajr, sunrise, Dhuhr, sunset, Maghrib and Islamic midnight with dated, zone-aware results in C#.
 - Added console city selection and Gregorian and Solar Hijri date input using the four embedded GeoNames records.
 - Compared all 33 IRIB observations in xUnit and recorded the four known residuals at second precision.

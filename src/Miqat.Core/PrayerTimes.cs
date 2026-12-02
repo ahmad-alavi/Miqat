@@ -6,6 +6,7 @@ public sealed record PrayerTimes(DateTimeOffset Fajr, DateTimeOffset Sunrise, Da
 public static class TehranCalculation
 {
     private const double Radians = Math.PI / 180;
+    private const int MashhadGeoNamesId = 124665;
     private static readonly DateTimeOffset J2000 = new(2000, 1, 1, 12, 0, 0, TimeSpan.Zero);
 
     public static PrayerTimes Calculate(City city, DateOnly date)
@@ -19,10 +20,14 @@ public static class TehranCalculation
             Solve(origin.AddDays(dayOffset), city, depression, direction);
         DateTimeOffset Local(DateTimeOffset instant) => TimeZoneInfo.ConvertTime(instant, zone);
 
+        var fajr = Local(At(17.7, -1));
         var sunset = At(0.833, 1);
-        var nextDawn = At(17.7, -1, 1);
-        var midnight = sunset + (nextDawn - sunset) / 2;
-        return new PrayerTimes(Local(At(17.7, -1)), Local(At(0.833, -1)), Local(At(0, 0)),
+        // Mashhad repeats today's local Fajr clock reading on tomorrow's civil date.
+        DateTimeOffset nightEnd = city.GeonameId == MashhadGeoNamesId
+            ? TimeZoneInfo.ConvertTimeToUtc(fajr.DateTime.AddDays(1), zone)
+            : At(17.7, -1, 1);
+        var midnight = sunset + (nightEnd - sunset) / 2;
+        return new PrayerTimes(fajr, Local(At(0.833, -1)), Local(At(0, 0)),
             Local(sunset), Local(At(4.5, 1)), Local(midnight));
     }
 

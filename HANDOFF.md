@@ -16,7 +16,7 @@ The owner approved eight displayed events, individually configurable playback an
 
 ## Verify and resume
 
-The [combined midnight comparison](RESEARCH.md#combined-midnight-comparison-with-miqat-coordinates) identifies one regression in Ahvaz and a better fit for Mashhad. Reproduce the final table with the offline research script before discussing any city-specific policy with the owner.
+Run the C# tests for the approved Mashhad midnight rule and the ten additional observations. Run `node research/compare-bulletins.mjs` to compare the two uniform endpoint conventions independently. See the [combined comparison](RESEARCH.md#combined-midnight-comparison-with-miqat-coordinates).
 
 For the Mashhad midnight residual, start with the [five consecutive bulletins](RESEARCH.md#consecutive-mashhad-regional-bulletins). Seek an independent series when dawn moves earlier and investigate the 10 Azar discrepancy before revising a general calculation rule.
 
@@ -24,4 +24,4 @@ For the Mashhad midnight residual, start with the [five consecutive bulletins](R
 2. Review [TASKS.md](TASKS.md) for the remaining calculation, location, time-zone, playback and design questions.
    Reproduce the four-profile comparison with `node research/compare-bulletins.mjs`. Its second table identifies the four Tehran discrepancies to investigate. The .NET build and test commands are independent of Node.
    The [city sample](research/iranian-city-sample.json) is the research input for coordinates. Review the city list and coordinate provenance before adopting a production catalogue.
-3. Run the [console examples](BUILD.md) and compare Mashhad, Ahvaz and Qom on 2026-12-02. The C# reference test checks all 33 entries, including the four known residuals documented in [STATUS.md](STATUS.md). Investigate publisher coordinates and rounding before claiming exact second-level agreement. The current authorization covers six events and the console. Separate Asr and Isha definitions, playback and desktop UI need further decisions.
+3. Run the [console examples](BUILD.md) and compare Mashhad, Ahvaz and Qom on 2026-12-02. The C# reference test checks all 33 entries, including the three known residuals documented in [STATUS.md](STATUS.md). Investigate publisher coordinates and rounding before claiming exact second-level agreement. The current authorization covers six events and the console. Separate Asr and Isha definitions, playback and desktop UI need further decisions.
