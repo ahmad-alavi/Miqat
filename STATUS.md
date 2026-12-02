@@ -12,6 +12,8 @@ The portability milestone added local handoff and recovery instructions. Verific
 
 ## Known issues and open work
 
+Five consecutive Mashhad bulletins have now been compared using regional inputs alone. Repeating the same-date Fajr clock reading reproduces four printed midnights exactly and misses one by 5.5 seconds. Using the next bulletin's Fajr is 24.5 to 29.5 seconds late on the four complete pairs. These are research results for 7–11 Azar 1405. [Paired evidence](RESEARCH.md#consecutive-mashhad-regional-bulletins)
+
 The [midnight investigation](RESEARCH.md#investigating-the-24-second-mashhad-midnight-discrepancy) reproduced the Mashhad bulletin's 22:35:57 from its own sunset and same-date Fajr clock reading. Cross-checks against the IRIB city/date form show that applying this convention across all cities would lose existing minute-level agreement in two comparisons using the form's inputs. The engine continues to use next-day dawn.
 
 The offline research city sample covers Tehran, Mashhad, Ahvaz and Qom. The solution built with zero warnings and errors and the infrastructure test passed. The desktop city selector is pending.

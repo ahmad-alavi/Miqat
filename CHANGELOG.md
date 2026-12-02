@@ -15,6 +15,8 @@
 
 ### Documentation
 
+- Compared sunset, Fajr and midnight across five consecutive second-precision Mashhad regional bulletins and recorded the exceptional 10 Azar result.
+
 - Compared four published regional midnight values with paired dates in the IRIB city/date form and documented the source-dependent Mashhad discrepancy.
 
 - Added same-day IRIB cases for Qom and Ahvaz alongside Mashhad, expanded the research city data and repeated the four-profile comparison on all 33 values.

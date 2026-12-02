@@ -39,7 +39,7 @@ WPF and MVVM are proposed for future Windows UI development. The component respo
 
 ## Open
 
-The broadcaster's midnight convention remains open. A same-date Fajr clock reading reproduces one Mashhad bulletin exactly, while the four-case [comparison](RESEARCH.md#investigating-the-24-second-mashhad-midnight-discrepancy) gives mixed results. The existing engine uses the following day's dawn.
+The broadcaster's general midnight convention remains open. Repeating the same-date Fajr time best explains the [7–11 Azar Mashhad series](RESEARCH.md#consecutive-mashhad-regional-bulletins). Its applicability across seasons and cities remains unverified. The engine uses the following day's dawn.
 
 The [calculation reference review](RESEARCH.md) records candidate methods for reproducing IRIB times. Separate Asr and Isha values await evidence or an explicit owner decision on their meaning where the broadcaster supplies none.
 

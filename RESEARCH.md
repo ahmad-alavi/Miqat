@@ -15,7 +15,24 @@ Using only numbers in the Mashhad 11 Azar regional bulletin, the interval from s
 
 Assuming nearest-unit publication, next-day dawn agrees with the regional minute in Mashhad in Bahman and Ahvaz in Azar, while the repeated clock time misses by a minute in both. Both conventions agree to the minute in Ahvaz in Khordad. Seconds from the web form and rounded regional minutes come from different publications, so the comparisons are sensitive to source and rounding. Retain the current next-dawn engine and all four known residuals. The next discriminating evidence would be paired regional bulletins at second precision for consecutive dates in Mashhad, ideally in a season when dawn moves earlier.
 
+### Consecutive Mashhad regional bulletins
+
+We located five consecutive posts for Mashhad, 7–11 Azar 1405 (28 November–2 December 2026), in the [Telemoon public archive of the regional channel](https://telemoon.app/channel/khriribnews/posts). Each date below is the date printed in the bulletin. The post IDs link to the original channel. Text for the earlier posts was inspected through the archive. All input times in this comparison come from the posts themselves.
+
+| Azar 1405 | Published Fajr | Published sunset | Published midnight | Midpoint repeating that day's Fajr | Midpoint with next bulletin's Fajr |
+| --- | --- | --- | --- | --- | --- |
+| [7](https://t.me/khriribnews/196637) | 04:52:03 | 16:17:23 | 22:34:43 | 22:34:43 | 22:35:07.5 |
+| [8](https://t.me/khriribnews/196694) | 04:52:52 | 16:17:08 | 22:35:00 | 22:35:00 | 22:35:24.5 |
+| [9](https://t.me/khriribnews/196746) | 04:53:41 | 16:16:55 | 22:35:18 | 22:35:18 | 22:35:42.5 |
+| [10](https://t.me/khriribnews/196798) | 04:54:30 | 16:16:55 | 22:35:37 | 22:35:42.5 | 22:36:06.5 |
+| [11](https://t.me/khriribnews/196856) | 04:55:18 | 16:16:36 | 22:35:57 | 22:35:57 | Following bulletin unavailable in this series |
+
+For either column, add 86,400 seconds to the chosen Fajr clock reading and average it with sunset. In all four complete pairs the same-date Fajr clock reading gives the closer midpoint. It reproduces four of the five printed midnights exactly. On 10 Azar it gives a result 5.5 seconds late. Using the following bulletin's Fajr gives results 24.5 to 29.5 seconds late. The 9 and 10 Azar bulletins print identical sunsets. The cause of the 10 Azar discrepancy is unknown.
+
+The evidence supports a same-date Fajr approximation in this run of Mashhad bulletins. A series from a different season or station would test how broadly that finding applies. This diagnostic uses published inputs, while the application's engine calculates its own inputs and takes the midpoint to the following dawn.
+
 ## City data for offline selection
+
 
 On 2026-12-02 the project collected a [four-city research sample](research/iranian-city-sample.json) for the places covered by the comparison material. Each record includes a GeoNames identifier, coordinates, a named time zone and Persian city and province labels. The bulletin comparison reads these coordinates locally. The source pages list Asia/Tehran for all four cities. The actual coordinates used by IRIB are still unknown. [Tehran](https://www.geonames.org/112931/tehran.html) · [Mashhad](https://www.geonames.org/124665/mashhad.html) · [Ahvaz](https://www.geonames.org/144448/ahvaz.html) · [Qom](https://www.geonames.org/119208/qom.html)
 

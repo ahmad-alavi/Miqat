@@ -27,7 +27,8 @@
 - [x] Compare all 33 published values in the [IRIB reference cases](tests/Miqat.Tests/ReferenceData/irib-prayer-times.json) in xUnit.
 - [ ] Resolve the four Mashhad second-level residuals recorded in [STATUS.md](STATUS.md).
 - [x] Compare same-date and following-date Fajr for the four regional midnight observations using consecutive dates from the IRIB web form.
-- [ ] Find consecutive Mashhad regional bulletins at second precision to distinguish the two midnight conventions within the same publication.
+- [x] Compare five consecutive second-precision Mashhad bulletins from the same regional channel, including four complete next-dawn pairs.
+- [ ] Check whether the same-date Fajr pattern persists in a second-precision regional series when dawn moves earlier.
 
 - [ ] Validate the exact astronomical definition and method for each of the eight confirmed events.
 - [ ] Agree on the calculation method, rounding rules and expected results for representative dates and locations.
