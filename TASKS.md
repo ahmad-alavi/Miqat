@@ -19,6 +19,8 @@
 
 ## Pending decisions
 
+- [x] Compare candidate definitions for all eight events and record a dated five-event Tehran example in [RESEARCH.md](RESEARCH.md).
+
 - [ ] Validate the exact astronomical definition and method for each of the eight confirmed events.
 - [ ] Agree on the calculation method, rounding rules and expected results for representative dates and locations.
 - [ ] Specify supported locations, how users supply a location offline and which time zone applies to calculations and playback.

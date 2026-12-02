@@ -9,6 +9,8 @@
 
 ### Documentation
 
+- Compared candidate definitions for all eight events and recorded a published five-event Tehran comparison and a cross-date midnight arithmetic example.
+
 - Recorded the confirmed AI-independence rules and added a local documentation index, requirements reference, handoff, status, build instructions, research record and offline backup procedure.
 
 - Established the project scope, decision record, roadmap and task list for Miqat.

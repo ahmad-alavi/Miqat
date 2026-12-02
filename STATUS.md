@@ -10,6 +10,8 @@ The portability milestone added local handoff and recovery instructions. Verific
 
 ## Known issues and open work
 
+The first calculation research pass covers all eight events. A dated Tehran example supplies five comparison times. Reference selection, the separate Asr and Isha definitions, and acceptance fixtures remain open. See [RESEARCH.md](RESEARCH.md).
+
 Git previously reported a repository ownership mismatch when commands ran under a different Windows account. In an owner-verified checkout, a command-scoped exception such as `git -c safe.directory=D:/Projects/Miqat status` works without a global configuration change.
 
 Calculation rules and reference examples await product-owner validation. Feature implementation requires authorization. See [TASKS.md](TASKS.md) for outstanding work and [HANDOFF.md](HANDOFF.md) for where to resume.

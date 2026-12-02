@@ -4,7 +4,7 @@ Miqat is intended to provide offline prayer times and Adhan for Persian-speaking
 
 ## Current revision and completed work
 
-This handoff accompanies the local commit **Ensure AI-independent project portability and handoff**. To identify the latest commit in the copy you received, run `git log -1 --format="%h %s"` from its root. The preceding implementation commit is `262fe2c Initialize Miqat solution and project structure`.
+To identify the latest commit in the copy you received, run `git log -1 --format="%h %s"` from its root. The infrastructure milestone is `262fe2c` and the portability milestone is `88aeb89`.
 
 The solution, three project references, console entry point and xUnit smoke test are in place. The repository also contains build, research and backup instructions. See [STATUS.md](STATUS.md) for results and known issues, including the Git ownership issue encountered across Windows accounts.
 
@@ -18,4 +18,4 @@ The owner approved eight displayed events, individually configurable playback an
 
 1. From the repository root, follow [BUILD.md](BUILD.md) to restore and build the solution. Run `dotnet test Miqat.slnx --no-build`. The current smoke test checks that the test host can load Core.
 2. Review [TASKS.md](TASKS.md) for the remaining calculation, location, time-zone, playback and design questions.
-3. The proposed next step is to collect the owner's intended definitions for all eight events and representative dated, located examples. Record sources and assumptions in [RESEARCH.md](RESEARCH.md) and approved outcomes in [DECISIONS.md](DECISIONS.md). Obtain authorization before implementing the engine.
+3. Review the dated Tehran comparison and the candidate definitions in [RESEARCH.md](RESEARCH.md) with the owner. Establish the target timetable and what Asr and Isha represent. Collect reference rows with complete inputs, including next-day dawn for midnight. Record approvals in [DECISIONS.md](DECISIONS.md) and obtain authorization before implementing the engine.

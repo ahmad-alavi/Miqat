@@ -32,4 +32,6 @@ WPF and MVVM are proposed for future Windows UI development. The component respo
 
 ## Open
 
+The [calculation reference review](RESEARCH.md) records two candidate presets. The owner still needs to choose the reference and the intended meaning of the separate Asr and Isha times.
+
 The exact astronomical definitions and methods for the eight confirmed events await validation. Offline location and time-zone handling, playback edge cases and desktop technology approval are also tracked in [TASKS.md](TASKS.md).
