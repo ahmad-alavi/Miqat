@@ -20,6 +20,8 @@
 ## Pending decisions
 
 - [x] Compare candidate definitions for all eight events and record a dated five-event Tehran example in [RESEARCH.md](RESEARCH.md).
+- [x] Record IRIB announcements as the owner's accuracy reference.
+- [ ] Transcribe dated, city-specific IRIB bulletins and check exact agreement at the published precision for each available event.
 
 - [ ] Validate the exact astronomical definition and method for each of the eight confirmed events.
 - [ ] Agree on the calculation method, rounding rules and expected results for representative dates and locations.

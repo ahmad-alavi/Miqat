@@ -18,4 +18,4 @@ The owner approved eight displayed events, individually configurable playback an
 
 1. From the repository root, follow [BUILD.md](BUILD.md) to restore and build the solution. Run `dotnet test Miqat.slnx --no-build`. The current smoke test checks that the test host can load Core.
 2. Review [TASKS.md](TASKS.md) for the remaining calculation, location, time-zone, playback and design questions.
-3. Review the dated Tehran comparison and the candidate definitions in [RESEARCH.md](RESEARCH.md) with the owner. Establish the target timetable and what Asr and Isha represent. Collect reference rows with complete inputs, including next-day dawn for midnight. Record approvals in [DECISIONS.md](DECISIONS.md) and obtain authorization before implementing the engine.
+3. Collect primary IRIB bulletins for the same city and date as each reference case. Start from the Qom leads in [RESEARCH.md](RESEARCH.md). Check which events each bulletin covers. Resolve separate Asr and Isha values with the owner if evidence is missing. Obtain authorization before implementing the engine.

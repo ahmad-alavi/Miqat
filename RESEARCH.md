@@ -6,11 +6,11 @@ For each investigation, record the question, source and date, applicable inputs,
 
 ## Candidate calculation references reviewed on 2026-12-02
 
-The following candidates give the owner a basis for choosing what each displayed time means. The PrayTimes documentation describes that software's presets. An original University of Tehran timetable with its calculation inputs is still needed to verify any claim of agreement with the university.
+The following candidates are implementation leads for reproducing IRIB announcements. The PrayTimes documentation describes that software's presets. An original University of Tehran timetable with its calculation inputs is still needed to verify any claim of agreement with the university.
 
 | Event | Candidate definition or calculation | Detail to settle before acceptance |
 | --- | --- | --- |
-| Fajr | Morning solar depression of 17.7° in the Tehran preset or 16° in the Jafari preset. | Select the reference timetable. |
+| Fajr | Morning solar depression of 17.7° in the Tehran preset or 16° in the Jafari preset. | Compare the computed minute with dated IRIB announcements. |
 | Sunrise | First appearance of the solar disc. The conventional calculation uses a solar centre 0.833° below a level horizon. | Specify the horizon and elevation used by the reference. |
 | Dhuhr | Local solar transit. | Check whether the reference adds a precautionary offset. |
 | Asr | A shadow-length rule yields a single time. A jurisprudential source distinguishes the prayer window from the preferred time. | Define which instant the user sees, then choose its calculation rule. |
@@ -31,4 +31,10 @@ The Imam Mahdi Islamic Centre publishes the following results from its own engin
 
 The published row provides no values for Asr, Isha or Islamic Midnight. For a separate, synthetic arithmetic check, use sunset at 19:00 and next-day dawn at 04:00 at the same UTC offset. The nine-hour interval has its midpoint at 23:30 on the sunset date. A reference case for the actual Tehran midnight requires the following morning's dawn.
 
-Before promoting a row to a test fixture, capture the publisher, date, coordinates, time zone, rounding rule and tolerance. Add a winter case and a second city to check seasonal and longitude differences.
+### IRIB reference selected on 2026-12-02
+
+The approved comparison uses the local clock value IRIB announces for the named city, date and event. For announcements in hours and minutes, compare the displayed minute exactly. Record station, bulletin, civil date, city, time zone, event and announced value. Record coordinates and rounding conventions when known to help diagnose discrepancies. The July Tehran example above remains a secondary comparison.
+
+The IRIB Qom index lists a local timetable for 11 Azar 1405 (2026-12-02), article 5982291. The index verified the city and date. The article body could not be retrieved during this review, so no numerical values from that bulletin have been entered. [IRIB Qom](https://qom.irib-news.ir/) · [Dated bulletin](https://qom.irib-news.ir/fa/news/5982291/تقویم-و-اوقات-شرعی-چهارشنبه-11-آذر-1405-به-افق-قم)
+
+A syndicated copy attributed to IRIB Qom for 15 Shahrivar 1405 (2026-09-06, Asia/Tehran) gives Fajr 04:18, sunrise 05:43, Dhuhr 12:05 and Maghrib 18:44. The copy supplies no sunset, Asr, Isha or midnight value. Verify the four figures against the original before using them in acceptance tests. Collect original bulletins for additional cities and seasons. [Syndicated bulletin](https://wona.ir/news/29f0w9dwtc/تقویم-و-اوقات-شرعی-یکشنبه-15-شهریور-1405-به-افق-قم)

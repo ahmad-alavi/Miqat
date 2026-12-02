@@ -5,6 +5,7 @@
 | Decision | Consequence |
 | --- | --- |
 | Miqat is an offline Persian Windows application. | Core prayer-time and Adhan functions must work offline. |
+| On 2026-12-02 the owner selected IRIB announcements as the accuracy reference. | For a minute-level announcement, a displayed value one minute earlier or later fails the comparison for that city, date and event. |
 | Display Fajr, Sunrise, Dhuhr, Asr, Sunset, Maghrib, Isha and Islamic Midnight. | Playback is configurable for each event. Disabling playback leaves the event visible. |
 | Fajr, Dhuhr and Maghrib are the default automatic Adhan events. | The other five events begin with automatic playback disabled. |
 | Keep the calculation engine independent of the UI. | Calculation tests can exercise the engine without loading the desktop UI. |
@@ -32,6 +33,6 @@ WPF and MVVM are proposed for future Windows UI development. The component respo
 
 ## Open
 
-The [calculation reference review](RESEARCH.md) records two candidate presets. The owner still needs to choose the reference and the intended meaning of the separate Asr and Isha times.
+The [calculation reference review](RESEARCH.md) records candidate methods for reproducing IRIB times. Separate Asr and Isha values await evidence or an explicit owner decision on their meaning where the broadcaster supplies none.
 
 The exact astronomical definitions and methods for the eight confirmed events await validation. Offline location and time-zone handling, playback edge cases and desktop technology approval are also tracked in [TASKS.md](TASKS.md).
