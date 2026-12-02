@@ -1,0 +1,35 @@
+{
+  "attribution": "City identifiers, coordinates and time zones from GeoNames. Miqat selected the records and supplied Persian display names and province labels.",
+  "source": "https://www.geonames.org/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "retrievedOn": "2026-12-02",
+  "cities": [
+    {
+      "geonameId": 112931,
+      "name": "Tehran",
+      "persianName": "تهران",
+      "persianProvince": "تهران",
+      "latitude": 35.69439,
+      "longitude": 51.42151,
+      "timeZone": "Asia/Tehran"
+    },
+    {
+      "geonameId": 124665,
+      "name": "Mashhad",
+      "persianName": "مشهد",
+      "persianProvince": "خراسان رضوی",
+      "latitude": 36.29807,
+      "longitude": 59.60567,
+      "timeZone": "Asia/Tehran"
+    },
+    {
+      "geonameId": 144448,
+      "name": "Ahvaz",
+      "persianName": "اهواز",
+      "persianProvince": "خوزستان",
+      "latitude": 31.31901,
+      "longitude": 48.68420,
+      "timeZone": "Asia/Tehran"
+    }
+  ]
+}

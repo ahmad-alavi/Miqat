@@ -3,7 +3,7 @@
 import { readFileSync } from 'node:fs';
 
 const cases = JSON.parse(readFileSync(new URL('../tests/Miqat.Tests/ReferenceData/irib-prayer-times.json', import.meta.url), 'utf8'));
-const coordinates = { Mashhad: [36.29807, 59.60567], Ahvaz: [31.31901, 48.68420] };
+const { cities } = JSON.parse(readFileSync(new URL('./iranian-city-sample.json', import.meta.url), 'utf8'));
 const profiles = [
   { name: 'Tehran', fajr: 17.7, maghrib: 4.5, nightEndsAtDawn: true },
   { name: 'Jafari', fajr: 16, maghrib: 4, nightEndsAtDawn: true },
@@ -60,10 +60,11 @@ for (const profile of profiles) {
   const eveningErrors = [];
   let exactAtPublishedPrecision = 0;
   for (const row of cases) {
-    const [lat, lon] = coordinates[row.city];
+    const city = cities.find(candidate => candidate.name === row.city && candidate.timeZone === row.timeZone);
+    if (!city) throw new Error('Missing reference city for ' + row.city + ' in ' + row.timeZone);
     const day = (Date.parse(row.date + 'T00:00:00Z') - Date.UTC(2000, 0, 1, 12)) / 86400000;
-    const events = dayEvents(day, lat, lon, profile);
-    const tomorrow = dayEvents(day + 1, lat, lon, profile);
+    const events = dayEvents(day, city.latitude, city.longitude, profile);
+    const tomorrow = dayEvents(day + 1, city.latitude, city.longitude, profile);
     const end = profile.nightEndsAtDawn ? tomorrow.fajr : tomorrow.sunrise;
     events.islamicMidnight = ((events.sunset + 1440 + end) / 2) % 1440;
     for (const [event, time] of Object.entries(row.expected)) {

@@ -9,6 +9,8 @@
 
 ### Documentation
 
+- Added an attributed offline city sample for Tehran, Mashhad and Ahvaz. The research comparison now reads its city coordinates from the sample.
+
 - Recorded offline city selection and an acceptance check for changing the city used for the timetable and upcoming Adhan.
 
 - Compared four published conventions against the regional bulletins with a reproducible offline script. The Tehran convention was the closest in this sample.

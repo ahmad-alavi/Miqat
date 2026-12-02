@@ -1,5 +1,11 @@
 # Research and assumptions
 
+## City data for offline selection
+
+On 2026-12-02 the project collected a [three-city research sample](research/iranian-city-sample.json) for the places covered by the comparison material. Each record includes a GeoNames identifier, coordinates, a named time zone and Persian city and province labels. The bulletin comparison reads these coordinates locally. The source pages list Asia/Tehran for all three cities. The actual coordinates used by IRIB are still unknown. [Tehran](https://www.geonames.org/112931/tehran.html) · [Mashhad](https://www.geonames.org/124665/mashhad.html) · [Ahvaz](https://www.geonames.org/144448/ahvaz.html)
+
+The sample carries its attribution and license alongside the records. GeoNames offers country downloads for expanding the sample. Production coverage and the source of the final coordinates await review. [GeoNames downloads and attribution](https://www.geonames.org/export/)
+
 The repository has no validated astronomical method or reference results for the eight events. Their names and playback defaults are confirmed in [REQUIREMENTS.md](REQUIREMENTS.md). The open questions and approvals are tracked in [TASKS.md](TASKS.md).
 
 For each investigation, record the question, source and date, applicable inputs, findings, assumptions and unresolved uncertainty here. For a calculation example, include the location, date, time zone and provenance of the expected result so another maintainer can reproduce it. Link an accepted conclusion to its entry in [DECISIONS.md](DECISIONS.md).

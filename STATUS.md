@@ -10,6 +10,8 @@ The portability milestone added local handoff and recovery instructions. Verific
 
 ## Known issues and open work
 
+The offline research city sample covers Tehran, Mashhad and Ahvaz. After switching the comparison to this file, the Tehran profile reproduced the same 19 exact matches across 23 reference values. The solution built with zero warnings and errors and the infrastructure test passed. The desktop city selector is pending.
+
 The Tehran candidate matched all 17 minute-level values and two of six second-level values in the offline comparison. Its largest discrepancy after rounding was 24 seconds for Mashhad midnight. The comparison tool is a standalone research script.
 
 Four regional IRIB channel bulletins provide 23 offline reference values for Mashhad and Ahvaz across four seasons. One bulletin reports seconds. The future engine still needs comparison with these cases. Asr and Isha have no separate values in the four bulletins. See [RESEARCH.md](RESEARCH.md).

@@ -28,6 +28,7 @@
 - [ ] Validate the exact astronomical definition and method for each of the eight confirmed events.
 - [ ] Agree on the calculation method, rounding rules and expected results for representative dates and locations.
 - [x] Record offline selection of a city as the user's way to obtain local times.
+- [x] Source an attributed offline sample for Tehran, Mashhad and Ahvaz and use it in the bulletin comparison.
 - [ ] Establish the supported city list, coordinate source and time-zone data for calculation and playback.
 - [ ] Define playback behavior when Windows is asleep or the application is closed at a scheduled time.
 - [ ] Review the proposed WPF and MVVM approach for the desktop UI.
