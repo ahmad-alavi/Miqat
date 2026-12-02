@@ -39,6 +39,8 @@ WPF and MVVM are proposed for future Windows UI development. The component respo
 
 ## Open
 
+The six February Mashhad bulletins support the repeated-clock candidate at minute precision. Retain the next-dawn implementation pending a combined regression comparison and a decision about conflicting regional observations.
+
 The broadcaster's general midnight convention remains open. Repeating the same-date Fajr time best explains the [7–11 Azar Mashhad series](RESEARCH.md#consecutive-mashhad-regional-bulletins). Its applicability across seasons and cities remains unverified. The engine uses the following day's dawn.
 
 The [calculation reference review](RESEARCH.md) records candidate methods for reproducing IRIB times. Separate Asr and Isha values await evidence or an explicit owner decision on their meaning where the broadcaster supplies none.

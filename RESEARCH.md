@@ -31,7 +31,25 @@ For either column, add 86,400 seconds to the chosen Fajr clock reading and avera
 
 The evidence supports a same-date Fajr approximation in this run of Mashhad bulletins. A series from a different season or station would test how broadly that finding applies. This diagnostic uses published inputs, while the application's engine calculates its own inputs and takes the midpoint to the following dawn.
 
+### Mashhad when dawn moves earlier
+
+Six consecutive Mashhad bulletins from the regional IRIB Eitaa channel, 3–8 Esfand 1404 (22–27 February 2026), announce midnight at 23:03. Their Fajr and sunset times have minute precision. The first three time columns below are transcriptions. The last two columns use a separate source of inputs: the second-precision [IRIB prayer form](https://www.irib-news.ir/fa/prayer) for Mashhad (Razavi Khorasan 11, city 82), queried for 3–9 Esfand. Each midpoint averages sunset with the chosen dawn clock reading plus 24 hours. Half seconds arise from the arithmetic.
+
+| Bulletin | Regional Fajr | Regional sunset | Regional midnight | Form sunset | Form Fajr | Following form Fajr | Repeated-clock midpoint | Next-dawn midpoint |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [3 Esfand](https://eitaa.com/khriribnews/36447) | 04:47 | 17:19 | 23:03 | 17:18:57 | 04:47:32 | 04:46:22 | 23:03:14.5 | 23:02:39.5 |
+| [4 Esfand](https://eitaa.com/khriribnews/36500) | 04:46 | 17:20 | 23:03 | 17:19:56 | 04:46:22 | 04:45:11 | 23:03:09 | 23:02:33.5 |
+| [5 Esfand](https://eitaa.com/khriribnews/36544) | 04:45 | 17:21 | 23:03 | 17:20:54 | 04:45:11 | 04:43:59 | 23:03:02.5 | 23:02:26.5 |
+| [6 Esfand](https://eitaa.com/khriribnews/36598) | 04:43 | 17:22 | 23:03 | 17:21:52 | 04:43:59 | 04:42:46 | 23:02:55.5 | 23:02:19 |
+| [7 Esfand](https://eitaa.com/khriribnews/36642) | 04:42 | 17:23 | 23:03 | 17:22:50 | 04:42:46 | 04:41:31 | 23:02:48 | 23:02:10.5 |
+| [8 Esfand](https://eitaa.com/khriribnews/36695) | 04:41 | 17:24 | 23:03 | 17:23:48 | 04:41:31 | 04:40:16 | 23:02:39.5 | 23:02:02 |
+
+With nearest-minute rounding, repeating the form's same-date Fajr agrees on six days and the following form Fajr on two. With Miqat's own inputs the same-date candidate agrees on all six. To reproduce the latter, run the console with Mashhad, dates sh:1404-12-03 through sh:1404-12-08, and --seconds, then average the printed Fajr and sunset as above. The production console's default midnight agrees only on 3 Esfand. It displays 23:02 on each of the five following dates. These are six additional observations outside the original 33-value regression fixture.
+
+The falling-dawn series supports the same-date hypothesis for these regional announcements at minute precision. Regional seconds for this series remain unavailable. For a production change, evaluate the candidate against the full corpus, including the 27 Bahman Mashhad case and other cities, to identify regressions before selecting a rule.
+
 ## City data for offline selection
+
 
 
 On 2026-12-02 the project collected a [four-city research sample](research/iranian-city-sample.json) for the places covered by the comparison material. Each record includes a GeoNames identifier, coordinates, a named time zone and Persian city and province labels. The bulletin comparison reads these coordinates locally. The source pages list Asia/Tehran for all four cities. The actual coordinates used by IRIB are still unknown. [Tehran](https://www.geonames.org/112931/tehran.html) · [Mashhad](https://www.geonames.org/124665/mashhad.html) · [Ahvaz](https://www.geonames.org/144448/ahvaz.html) · [Qom](https://www.geonames.org/119208/qom.html)

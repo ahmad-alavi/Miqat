@@ -12,6 +12,8 @@ The portability milestone added local handoff and recovery instructions. Verific
 
 ## Known issues and open work
 
+In a separate six-day Mashhad check (3–8 Esfand 1404), the current console matched the announced midnight on one day and displayed it one minute early on five. Repeating the same-date Fajr with the console's inputs matched all six published minutes. These cases are separate from the initial 33-value regression run. [Inputs and results](RESEARCH.md#mashhad-when-dawn-moves-earlier)
+
 Five consecutive Mashhad bulletins have now been compared using regional inputs alone. Repeating the same-date Fajr clock reading reproduces four printed midnights exactly and misses one by 5.5 seconds. Using the next bulletin's Fajr is 24.5 to 29.5 seconds late on the four complete pairs. These are research results for 7–11 Azar 1405. [Paired evidence](RESEARCH.md#consecutive-mashhad-regional-bulletins)
 
 The [midnight investigation](RESEARCH.md#investigating-the-24-second-mashhad-midnight-discrepancy) reproduced the Mashhad bulletin's 22:35:57 from its own sunset and same-date Fajr clock reading. Cross-checks against the IRIB city/date form show that applying this convention across all cities would lose existing minute-level agreement in two comparisons using the form's inputs. The engine continues to use next-day dawn.

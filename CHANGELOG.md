@@ -15,6 +15,8 @@
 
 ### Documentation
 
+- Added a six-day falling-dawn comparison from the Mashhad regional channel, including daily web-form inputs and the observed console discrepancy on five days.
+
 - Compared sunset, Fajr and midnight across five consecutive second-precision Mashhad regional bulletins and recorded the exceptional 10 Azar result.
 
 - Compared four published regional midnight values with paired dates in the IRIB city/date form and documented the source-dependent Mashhad discrepancy.

@@ -16,6 +16,8 @@ The owner approved eight displayed events, individually configurable playback an
 
 ## Verify and resume
 
+The [falling-dawn check](RESEARCH.md#mashhad-when-dawn-moves-earlier) now covers six February regional bulletins at minute precision. Compare both endpoint rules on the combined sample and review any losses in previous exact results before changing the engine.
+
 For the Mashhad midnight residual, start with the [five consecutive bulletins](RESEARCH.md#consecutive-mashhad-regional-bulletins). Seek an independent series when dawn moves earlier and investigate the 10 Azar discrepancy before revising a general calculation rule.
 
 1. From the repository root, follow [BUILD.md](BUILD.md) to restore and build the solution. Run `dotnet test Miqat.slnx --no-build`. The current smoke test checks that the test host can load Core.

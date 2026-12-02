@@ -29,6 +29,7 @@
 - [x] Compare same-date and following-date Fajr for the four regional midnight observations using consecutive dates from the IRIB web form.
 - [x] Compare five consecutive second-precision Mashhad bulletins from the same regional channel, including four complete next-dawn pairs.
 - [ ] Check whether the same-date Fajr pattern persists in a second-precision regional series when dawn moves earlier.
+- [x] Compare six consecutive falling-dawn Mashhad bulletins at their published minute precision and quantify the five additional production misses.
 
 - [ ] Validate the exact astronomical definition and method for each of the eight confirmed events.
 - [ ] Agree on the calculation method, rounding rules and expected results for representative dates and locations.
