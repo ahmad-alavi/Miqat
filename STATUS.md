@@ -4,6 +4,8 @@
 
 ## Verified baseline
 
+On 2026-12-03 the expanded regression fixture contained 45 reference values. The C# console matched 39, including 36 of the 39 published minutes. Across two new spring Mashhad bulletins the two midnights and one sunrise displayed one minute late. All seven tests passed and the build reported zero warnings or errors. [Spring comparison](RESEARCH.md#spring-mashhad-validation)
+
 On 2026-12-02 the six-event milestone built with zero warnings and errors and passed all four xUnit cases. The tests compared all 33 archived bulletin entries, reproduced the four known second-level differences, and checked midnight across dates. Console checks covered four cities, city identifiers, both calendars, Persian digits, minute and second output, and invalid input.
 
 At source commit `262fe2c`, SDK 10.0.404 restored all four projects and built them with zero warnings and errors. The test host loaded Core successfully (one test passed), and the console ran. Reproduce these checks with [BUILD.md](BUILD.md).

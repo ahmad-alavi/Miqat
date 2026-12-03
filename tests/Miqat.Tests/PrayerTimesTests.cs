@@ -7,7 +7,7 @@ namespace Miqat.Tests;
 public class PrayerTimesTests
 {
     [Fact]
-    public void ReproducesReferenceComparisonIncludingKnownSecondLevelResiduals()
+    public void ReproducesReferenceComparisonAtBulletinPrecision()
     {
         string path = Path.Combine(AppContext.BaseDirectory, "ReferenceData", "irib-prayer-times.json");
         using var rows = JsonDocument.Parse(File.ReadAllText(path));
@@ -37,8 +37,11 @@ public class PrayerTimesTests
                 compared++;
             }
         }
-        Assert.Equal(33, compared);
-        Assert.Equal(3, residuals.Count);
+        Assert.Equal(45, compared);
+        Assert.Equal(6, residuals.Count);
+        Assert.Equal(1L, residuals["Mashhad/2023-05-20/islamicMidnight"]);
+        Assert.Equal(1L, residuals["Mashhad/2025-05-02/sunrise"]);
+        Assert.Equal(1L, residuals["Mashhad/2025-05-02/islamicMidnight"]);
         Assert.Equal(1L, residuals["Mashhad/2026-12-02/fajr"]);
         Assert.Equal(2L, residuals["Mashhad/2026-12-02/sunrise"]);
         Assert.Equal(-10L, residuals["Mashhad/2026-12-02/maghrib"]);

@@ -1,6 +1,36 @@
 [
   {
     "city": "Mashhad",
+    "date": "2023-05-20",
+    "persianDate": "1402-02-30",
+    "timeZone": "Asia/Tehran",
+    "source": "https://t.me/khriribnews/123154",
+    "expected": {
+      "fajr": "02:41",
+      "sunrise": "04:22",
+      "dhuhr": "11:28",
+      "sunset": "18:35",
+      "maghrib": "18:55",
+      "islamicMidnight": "22:37"
+    }
+  },
+  {
+    "city": "Mashhad",
+    "date": "2025-05-02",
+    "persianDate": "1404-02-12",
+    "timeZone": "Asia/Tehran",
+    "source": "https://t.me/khriribnews/165594",
+    "expected": {
+      "fajr": "03:03",
+      "sunrise": "04:37",
+      "dhuhr": "11:29",
+      "sunset": "18:20",
+      "maghrib": "18:40",
+      "islamicMidnight": "22:41"
+    }
+  },
+  {
+    "city": "Mashhad",
     "date": "2025-02-15",
     "persianDate": "1403-11-27",
     "timeZone": "Asia/Tehran",

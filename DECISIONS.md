@@ -42,7 +42,7 @@ WPF and MVVM are proposed for future Windows UI development. The component respo
 
 The combined regression check documents the evidence for the approved Mashhad exception and the one-minute loss of accuracy that applying it in Ahvaz would cause.
 
-The broadcaster's general midnight convention remains open. The regional observations support a city-specific choice in Miqat.
+The broadcaster's general midnight convention remains open. The regional observations support a city-specific choice in Miqat. Two spring Mashhad bulletins favor next-day dawn at minute precision. A second-precision spring series would help evaluate a revision. [Spring comparison](RESEARCH.md#spring-mashhad-validation)
 
 The [calculation reference review](RESEARCH.md) records candidate methods for reproducing IRIB times. Separate Asr and Isha values await evidence or an explicit owner decision on their meaning where the broadcaster supplies none.
 

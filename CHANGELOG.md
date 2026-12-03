@@ -4,6 +4,8 @@
 
 ### Offline calculations
 
+- Expanded the regional regression fixture to 45 values and recorded two Mashhad spring midnight discrepancies and one sunrise discrepancy.
+
 - Applied the approved Mashhad midnight rule and verified ten additional published midnights. The engine now matches 30 of the original 33 reference values.
 
 - Implemented Fajr, sunrise, Dhuhr, sunset, Maghrib and Islamic midnight with dated, zone-aware results in C#.

@@ -1,5 +1,18 @@
 # Research and assumptions
 
+## Spring Mashhad validation
+
+Two spring bulletins published six events to the minute. The regression fixture preserves all twelve values. Miqat matched nine. Both published midnights matched the next-day Fajr calculation when rounded to the minute. The published precision leaves the broadcaster's choice of endpoint and rounding unresolved.
+
+| Bulletin | Published midnight | Miqat midnight | Next-dawn midnight | Other differences |
+| --- | --- | --- | --- | --- |
+| [30 Ordibehesht 1402](https://t.me/s/khriribnews?before=123174) | 22:37 | 22:38 | 22:37 | All five other events match |
+| [12 Ordibehesht 1404](https://t.me/s/khriribnews?before=165607) | 22:41 | 22:42 | 22:41 | Sunrise displays 04:38, bulletin prints 04:37 |
+
+The second archive also carries a TV schedule listing the noon Adhan at 11:28. The prayer bulletin for that date lists 11:29. The comparison uses the prayer bulletin consistently. Actual airtime requires separate verification.
+
+Across 45 values the approved C# implementation matches 39. In the 16-night study its city-specific rule matches 10, uniform next-day Fajr matches 6 and uniform repeated-clock Fajr matches 9. The 16-night study includes six of the 45 entries.
+
 ## Investigating the 24-second Mashhad midnight discrepancy
 
 On 2026-12-02 we compared the regional bulletins with the public IRIB News prayer form. Its city/date table publishes five events to seconds, ending at Maghrib. Midnight in the table below is transcribed from the regional bulletin. Both candidate midpoints are our calculations using the public form's sunset and Fajr. For the first candidate, carry the selected day's Fajr clock reading forward 24 hours. For the second, look up the following day's Fajr. All four nights keep the same UTC offset. [IRIB city/date form](https://www.irib-news.ir/fa/prayer)
@@ -50,9 +63,9 @@ The falling-dawn series supports the same-date hypothesis for these regional ann
 
 ### Combined midnight comparison with Miqat coordinates
 
-Run `node research/compare-bulletins.mjs` to print the signed difference for both endpoint rules on 14 distinct city/date pairs. The last table uses four published midnights from the original fixtures and ten [additional regional observations](research/additional-midnights.json). The comparison uses the unrounded Tehran-profile model for both rules and rounds each result once to the bulletin's precision.
+Run `node research/compare-bulletins.mjs` to print the signed difference for both endpoint rules on 16 distinct city/date pairs. The last table uses six published midnights from the fixtures and ten [additional regional observations](research/additional-midnights.json). The comparison uses the unrounded Tehran-profile model for both rules and rounds each result once to the bulletin's precision.
 
-The uniform next-dawn baseline matches 4/14 exactly. The repeated-clock candidate matches 9/14. For the twelve Mashhad observations the exact counts are 2 and 8 respectively. On the other four Mashhad observations the candidate runs one second late. For the two Ahvaz observations the next-dawn rule matches both. The candidate matches the May bulletin but gives 23:22 on 11 Azar, one minute earlier than the published 23:23. A nationwide switch would introduce that regression. The sample contains no published midnight for Tehran or Qom.
+In the original 14 cases the uniform next-dawn baseline matches 4/14 exactly. The repeated-clock candidate matches 9/14. For the twelve Mashhad observations the exact counts are 2 and 8 respectively. On the other four Mashhad observations the candidate runs one second late. For the two Ahvaz observations the next-dawn rule matches both. The candidate matches the May bulletin but gives 23:22 on 11 Azar, one minute earlier than the published 23:23. A nationwide switch would introduce that regression. The sample contains no published midnight for Tehran or Qom.
 
 The approved city-specific C# rule matches 10 of these 14 observations at their published precision. The four remaining differences are each one second late in Mashhad. This measures agreement with the sampled bulletins. The broadcaster's internal algorithm remains unverified.
 
@@ -120,16 +133,16 @@ The same-day set uses the Mashhad channel and two regional newsroom articles. Th
 
 ### Which convention best reproduces the bulletins?
 
-Among four published conventions, the Tehran profile has the lowest mean absolute error across the twelve Fajr and Maghrib observations and across all 33 values. Fajr and Maghrib distinguish the profiles directly. Sunrise, solar noon and sunset use identical calculations in this experiment.
+Among four published conventions, the Tehran profile has the lowest mean absolute error across the sixteen Fajr and Maghrib observations and across all 45 values. Fajr and Maghrib distinguish the profiles directly. Sunrise, solar noon and sunset use identical calculations in this experiment.
 
 | Profile | Fajr error (min) | Maghrib error (min) | Combined Fajr and Maghrib error (min) | All events error (min) | Exact at published precision |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Tehran | 0.26 | 0.23 | 0.24 | 0.22 | 29/33 |
-| Jafari (Qom) | 8.94 | 2.54 | 5.74 | 2.72 | 16/33 |
-| Muslim World League | 1.60 | 19.18 | 10.39 | 9.23 | 16/33 |
-| ISNA | 14.19 | 19.18 | 16.69 | 11.52 | 16/33 |
+| Tehran | 0.21 | 0.23 | 0.22 | 0.22 | 40/45 |
+| Jafari (Qom) | 9.38 | 2.59 | 5.99 | 2.87 | 21/45 |
+| Muslim World League | 1.70 | 19.39 | 10.55 | 9.96 | 21/45 |
+| ISNA | 14.87 | 19.39 | 17.13 | 12.31 | 21/45 |
 
-Run `node research/compare-bulletins.mjs` from the repository root to reproduce both tables with no package installation. Each event has equal weight. The error columns compare unrounded estimates with the printed clock times. Exact matches round predictions to the nearest unit printed in that bulletin. The Tehran profile matched all 27 minute-level entries. For the six Mashhad values on 2026-12-02 it matched Dhuhr and sunset to the second. Its signed errors on the other four were +1 s for Fajr, +2 s for sunrise, −10 s for Maghrib and +24 s for midnight.
+Run `node research/compare-bulletins.mjs` from the repository root to reproduce both tables with no package installation. Each event has equal weight. The error columns compare unrounded estimates with the printed clock times. Exact matches round predictions to the nearest unit printed in that bulletin. The Tehran profile matched 38 of 39 minute-level entries. For the six Mashhad values on 2026-12-02 it matched Dhuhr and sunset to the second. Its signed errors on the other four were +1 s for Fajr, +2 s for sunrise, −10 s for Maghrib and +24 s for midnight.
 
 The comparison uses solar coordinates evaluated at each event, UTC+03:30 and a level horizon with a sunrise/sunset depression of 0.833°. City coordinates are 36.29807° N, 59.60567° E for Mashhad, 31.31901° N, 48.68420° E for Ahvaz and 34.64010° N, 50.87640° E for Qom. All profiles use the same positions and solar model, with no fitted offsets. Profile-specific inputs are the Fajr and Maghrib depressions and the midnight endpoint. The Tehran candidate uses 17.7° at dawn, 4.5° at Maghrib and the following dawn for midnight. [Convention definitions](https://praytimes.org/docs/methods) · [Solar equations](https://praytimes.org/docs/calculation) · [Mashhad coordinates](https://www.geonames.org/124665/mashhad.html) · [Ahvaz coordinates](https://www.geonames.org/144448/ahvaz.html)
 
