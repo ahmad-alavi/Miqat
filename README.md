@@ -1,5 +1,7 @@
 # Miqat
 
+> میقات در حال توسعه است و هنوز نسخهٔ قابل نصب برای ویندوز منتشر نشده است.
+
 Miqat is an offline Persian Windows prayer-time and Adhan project. The current executable is a developer console. Start a transfer with [HANDOFF.md](HANDOFF.md) and follow [BUILD.md](BUILD.md) to run it with the .NET CLI.
 
 ## Local documentation
