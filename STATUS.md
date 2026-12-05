@@ -4,6 +4,8 @@
 
 ## Verified baseline
 
+The active Bridge path is local Windows storage. On 2026-12-05 Bridge.Core.InboxQueue detected synthetic task `local-probe-aae12e522fbc4a80877b92d9aaf25af0` with SHA-256 `638EDC967F2E672AF5F8FB9232DC01E987842EBF1DADDCFEDE7715030F0A800E` at 18:08:08.8980170 UTC. The test read back its local Outbox transport receipt at 18:08:08.9490308 UTC with SHA-256 `7E88E3D9450A07C103167BDAF09F57DEF4D54D2CCD85FE1B8322B5843D32B7CD`. No task was executed or human review simulated. Earlier network tests below are historical.
+
 On 2026-12-05 Windows repeated the Drive v3 requests without an API key or Authorization header. Only error fields and UTC times were recorded.
 
 | UTC | Operation | HTTP | errors[].reason | error.message | details[].reason |

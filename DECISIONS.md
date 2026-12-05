@@ -5,7 +5,7 @@
 | Decision | Consequence |
 | --- | --- |
 | Miqat is an offline Persian Windows application. | Core prayer-time and Adhan functions must work offline. |
-| The owner requested local Inbox and Outbox directories under the Miqat project for the existing Bridge. | A Windows Drive API transport is conditional on authorized direct access. Preserve the existing review and task execution rules. |
+| The owner requested local Inbox and Outbox directories under the Miqat project for the existing Bridge. | Continue locally. Google Cloud OAuth and the Tehran server are out of the active workflow. Preserve the existing review and task execution rules. |
 | On 2026-12-02 the owner confirmed that the user selects a city to obtain its local prayer times. | Use the selected city for the timetable and its Adhan schedule. The list of supported cities and the source of their coordinates remain open. |
 | On 2026-12-02 the owner selected IRIB announcements as the accuracy reference. | For a minute-level announcement, a displayed value one minute earlier or later fails the comparison for that city, date and event. |
 | Display Fajr, Sunrise, Dhuhr, Asr, Sunset, Maghrib, Isha and Islamic Midnight. | Playback is configurable for each event. Disabling playback leaves the event visible. |
@@ -41,7 +41,7 @@ WPF and MVVM are proposed for future Windows UI development. The component respo
 
 ## Open
 
-A temporary Tehran SFTP receiver has passed an end-to-end file integrity check. Selection and deployment of a permanent Bridge transport, service account and polling policy remain open. See [STATUS.md](STATUS.md).
+Any future exchange between separate devices needs a separately selected transport. The local queue test covers one Windows host.
 
 Tehran TV’s 11–14 Azar schedules give a direct reference for scheduled starts. The public city/date form remains secondary. Actual transmission times and seasonal coverage remain open. [Evidence](RESEARCH.md#tehran-tv-scheduled-adhan-starts)
 

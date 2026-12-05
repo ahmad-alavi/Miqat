@@ -4,6 +4,8 @@
 
 ### Bridge verification
 
+- Switched the active handoff to local Windows queues and verified one synthetic intake and transport receipt with the existing Bridge.Core.
+
 - Captured sanitized Drive API error reasons and messages per operation before desktop OAuth setup.
 
 - Set up local, Git-ignored Bridge queues and recorded the Windows Drive API authentication blocker.
