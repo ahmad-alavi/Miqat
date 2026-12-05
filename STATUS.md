@@ -4,6 +4,8 @@
 
 ## Verified baseline
 
+Verification started from `f873a4e728eac6cc761b3d814f63d5b17855b4ae`. On 2026-12-05, .NET SDK 10.0.404 restored and built Miqat with zero warnings and errors. All 11 tests passed. A fresh Release build of Bridge.Core also succeeded. Test-LocalBridge.ps1 received `local-probe-034c93cc4d034789978481be81969424` at 18:16:22.1905617 UTC and verified its local transport receipt at 18:16:22.2500135 UTC. Receipt SHA-256: `10EADFA1B02CE39411EC28381DF69BFBB37007CF1D76D96A7D0F5606B6931407`.
+
 The active Bridge path is local Windows storage. On 2026-12-05 Bridge.Core.InboxQueue detected synthetic task `local-probe-aae12e522fbc4a80877b92d9aaf25af0` with SHA-256 `638EDC967F2E672AF5F8FB9232DC01E987842EBF1DADDCFEDE7715030F0A800E` at 18:08:08.8980170 UTC. The test read back its local Outbox transport receipt at 18:08:08.9490308 UTC with SHA-256 `7E88E3D9450A07C103167BDAF09F57DEF4D54D2CCD85FE1B8322B5843D32B7CD`. No task was executed or human review simulated. Earlier network tests below are historical.
 
 On 2026-12-05 Windows repeated the Drive v3 requests without an API key or Authorization header. Only error fields and UTC times were recorded.

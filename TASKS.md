@@ -2,6 +2,8 @@
 
 ## Documentation baseline
 
+- [x] Align the handoff with the approved eight-event display and playback defaults and verify the current six-event build and local Bridge receipt.
+
 - [x] Record the product scope, eight-time display requirement and default automatic Adhan events.
 - [x] Document the independent calculation engine, proposed stack and product owner's design authority.
 - [x] Record the eight confirmed events, their Persian names and their individual playback defaults.
