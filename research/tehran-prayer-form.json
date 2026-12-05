@@ -1,0 +1,13 @@
+{
+  "city": "Tehran",
+  "timeZone": "Asia/Tehran",
+  "source": "https://www.irib-news.ir/fa/prayer",
+  "postUrl": "https://www.irib-news.ir/fa/prayer/time/8/57/{persianDateWithoutSeparators}",
+  "retrieved": "2026-12-05",
+  "rows": [
+    { "persianDate": "1404-12-14", "Fajr": "05:06:57", "Sunrise": "06:30:08", "Dhuhr": "12:16:12", "Sunset": "18:02:48", "Maghrib": "18:20:58" },
+    { "persianDate": "1405-02-14", "Fajr": "03:35:48", "Sunrise": "05:09:50", "Dhuhr": "12:01:23", "Sunset": "18:53:27", "Maghrib": "19:12:57" },
+    { "persianDate": "1405-05-14", "Fajr": "03:39:38", "Sunrise": "05:15:18", "Dhuhr": "12:10:36", "Sunset": "19:05:24", "Maghrib": "19:25:01" },
+    { "persianDate": "1405-09-14", "Fajr": "05:29:50", "Sunrise": "06:59:05", "Dhuhr": "11:55:06", "Sunset": "16:50:55", "Maghrib": "17:11:00" }
+  ]
+}

@@ -16,6 +16,8 @@ The owner approved eight displayed events, individually configurable playback an
 
 ## Verify and resume
 
+After building, run `node research/compare-tehran-form.mjs` for Tehran. Seek a dated Tehran broadcast bulletin to check how the station announces the five cases that differ after rounding.
+
 Run the C# tests for the approved Mashhad midnight rule and the ten additional observations. Run `node research/compare-bulletins.mjs` to compare the two uniform endpoint conventions independently. See the [combined comparison](RESEARCH.md#combined-midnight-comparison-with-miqat-coordinates).
 
 For the Mashhad midnight residual, start with the [five consecutive bulletins](RESEARCH.md#consecutive-mashhad-regional-bulletins). Seek an independent series when dawn moves earlier and investigate the 10 Azar discrepancy before revising a general calculation rule.

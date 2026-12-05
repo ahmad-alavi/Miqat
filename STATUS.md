@@ -4,6 +4,8 @@
 
 ## Verified baseline
 
+On 2026-12-05 the Tehran console matched 15 of 20 rounded minutes and one published second in a four-season comparison against the public IRIB city/date form. The maximum difference was 50 seconds. [Tehran evidence](RESEARCH.md#tehran-citydate-form-across-four-seasons)
+
 On 2026-12-03 the expanded regression fixture contained 45 reference values. The C# console matched 39, including 36 of the 39 published minutes. Across two new spring Mashhad bulletins the two midnights and one sunrise displayed one minute late. All seven tests passed and the build reported zero warnings or errors. [Spring comparison](RESEARCH.md#spring-mashhad-validation)
 
 On 2026-12-02 the six-event milestone built with zero warnings and errors and passed all four xUnit cases. The tests compared all 33 archived bulletin entries, reproduced the four known second-level differences, and checked midnight across dates. Console checks covered four cities, city identifiers, both calendars, Persian digits, minute and second output, and invalid input.

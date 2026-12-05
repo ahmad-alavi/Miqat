@@ -4,6 +4,8 @@
 
 ### Offline calculations
 
+- Added a reproducible 20-value Tehran comparison using both output modes of the offline console.
+
 - Expanded the regional regression fixture to 45 values and recorded two Mashhad spring midnight discrepancies and one sunrise discrepancy.
 
 - Applied the approved Mashhad midnight rule and verified ten additional published midnights. The engine now matches 30 of the original 33 reference values.

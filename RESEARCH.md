@@ -1,5 +1,11 @@
 # Research and assumptions
 
+## Tehran city/date form across four seasons
+
+On 2026-12-05 we archived the five displayed times for Tehran on the 14th of Esfand 1404 and Ordibehesht, Mordad and Azar 1405. The public form uses province 8 and city 57. Select Tehran and the Solar Hijri date or POST to the dated address recorded in the [offline fixture](research/tehran-prayer-form.json). The form ends at Maghrib. Actual on-air transmission times and midnight require separate evidence. [IRIB prayer form](https://www.irib-news.ir/fa/prayer)
+
+After a Debug build, run `node research/compare-tehran-form.mjs`. It reads both display modes of the console. For the minute comparison, round each published clock reading to the nearest minute. The website itself publishes seconds. Of 20 values, 1 matched at second precision and 15 matched at rounded minute precision. The other five displayed a minute early: Fajr and sunrise in Esfand and Ordibehesht, and Dhuhr in Mordad. The largest absolute difference was 50 seconds for sunrise in Esfand. Coordinates and rounding used by the publisher are unverified. These form observations are separate from the 45 regional bulletin entries.
+
 ## Spring Mashhad validation
 
 Two spring bulletins published six events to the minute. The regression fixture preserves all twelve values. Miqat matched nine. Both published midnights matched the next-day Fajr calculation when rounded to the minute. The published precision leaves the broadcaster's choice of endpoint and rounding unresolved.

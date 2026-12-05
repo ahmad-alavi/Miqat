@@ -19,6 +19,8 @@
 
 ## Pending decisions
 
+- [x] Archive four seasonal Tehran form rows and verify both display precisions through the offline console.
+
 - [x] Compare candidate definitions for all eight events and record a dated five-event Tehran example in [RESEARCH.md](RESEARCH.md).
 - [x] Record IRIB announcements as the owner's accuracy reference.
 - [x] Transcribe dated regional bulletins from two cities across four seasons at their published precision.
