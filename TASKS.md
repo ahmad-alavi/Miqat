@@ -19,6 +19,8 @@
 
 ## Pending decisions
 
+- [x] Record direct Windows Drive error fields before authentication to distinguish observed failures from untested project or file permissions.
+
 - [x] Prepare local Inbox and Outbox directories and check Windows Drive API access to the private folder and existing probe.
 - [ ] Obtain local Drive OAuth authorization, verify direct reads, then run one approved harmless receive/report round trip with hashes and UTC timestamps.
 

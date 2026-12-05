@@ -4,6 +4,16 @@
 
 ## Verified baseline
 
+On 2026-12-05 Windows repeated the Drive v3 requests without an API key or Authorization header. Only error fields and UTC times were recorded.
+
+| UTC | Operation | HTTP | errors[].reason | error.message | details[].reason |
+| --- | --- | --- | --- | --- | --- |
+| 18:00:09 | Get private folder metadata | 403 | forbidden | Permission denied on the service. | ACCESS_DENIED |
+| 18:00:10 | List private Inbox | 403 | forbidden | Permission denied on the service. | ACCESS_DENIED |
+| 18:00:11 | Download existing probe bytes | 403 | forbidden | The request is missing a valid API key. | absent |
+
+These requests lacked a Google user identity and an identified application project. The responses do not establish whether the intended project's API is enabled or whether the Bridge account has access to those files. Check each with the authorized desktop client. An API key alone cannot authorize private file access.
+
 The Bridge exchange root on Windows is `D:\Projects\Miqat`, with local Inbox and Outbox directories on fixed NTFS storage. At setup both were empty. The account connector could identify the private Drive folders and the existing 57-byte probe. Direct unauthenticated Drive v3 requests from Windows to get folder metadata, list Inbox children and download the probe returned HTTP 403. The checked local credential locations supplied no Drive OAuth authorization. No new test task was received or report returned via the API. No round-trip ID, checksum or timestamps exist for this attempt.
 
 On 2026-12-05 Windows authenticated to the Tehran server using only the dedicated local key and strict verification of the previously accepted host key. Read-only inspection found Ubuntu 24.04 LTS, two CPUs, 1.9 GiB RAM, 17 GiB free on the root filesystem, a synchronized UTC clock and TCP 22 listening. The only failed systemd unit was swapfile.swap. The swap file was zero bytes and no swap was active.

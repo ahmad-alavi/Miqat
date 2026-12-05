@@ -4,6 +4,8 @@
 
 ### Bridge verification
 
+- Captured sanitized Drive API error reasons and messages per operation before desktop OAuth setup.
+
 - Set up local, Git-ignored Bridge queues and recorded the Windows Drive API authentication blocker.
 
 - Verified key-based SSH and temporary automatic SFTP delivery through Tehran. Checked delayed and fresh cloud probes separately.
