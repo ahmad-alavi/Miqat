@@ -5,6 +5,10 @@ artifacts/
 *.nupkg
 *.snupkg
 
+# Local Bridge queues may contain private messages and reports
+/Inbox/
+/Outbox/
+
 # Local IDE state
 .vs/
 .idea/

@@ -4,6 +4,8 @@
 
 ## Verified baseline
 
+The Bridge exchange root on Windows is `D:\Projects\Miqat`, with local Inbox and Outbox directories on fixed NTFS storage. At setup both were empty. The account connector could identify the private Drive folders and the existing 57-byte probe. Direct unauthenticated Drive v3 requests from Windows to get folder metadata, list Inbox children and download the probe returned HTTP 403. The checked local credential locations supplied no Drive OAuth authorization. No new test task was received or report returned via the API. No round-trip ID, checksum or timestamps exist for this attempt.
+
 On 2026-12-05 Windows authenticated to the Tehran server using only the dedicated local key and strict verification of the previously accepted host key. Read-only inspection found Ubuntu 24.04 LTS, two CPUs, 1.9 GiB RAM, 17 GiB free on the root filesystem, a synchronized UTC clock and TCP 22 listening. The only failed systemd unit was swapfile.swap. The swap file was zero bytes and no swap was active.
 
 In a temporary SFTP test, the Windows receiver listed a private server directory before a final JSON file existed. A separate publisher renamed a staged upload to the final name. Automatic polling then found it, downloaded it, and passed it to the existing Bridge.Core.Review reader. After 47.7 seconds from watcher start, the task ID matched and the SHA-256 of all 361 bytes matched at the source, on the server and in the local reader (`723F2FCD8A095F863D8F3C87F3FFE3481A5BE707FA7436C2A927204BF759181E`). The sample required local approval and disabled execution. The test cleaned up the temporary files. No persistent receiver, server queue or desktop integration was installed.

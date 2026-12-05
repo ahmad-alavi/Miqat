@@ -19,6 +19,9 @@
 
 ## Pending decisions
 
+- [x] Prepare local Inbox and Outbox directories and check Windows Drive API access to the private folder and existing probe.
+- [ ] Obtain local Drive OAuth authorization, verify direct reads, then run one approved harmless receive/report round trip with hashes and UTC timestamps.
+
 - [ ] Verify cloud-to-Windows Bridge Inbox delivery with a fresh file and matching hash, without manually refreshing Explorer. See the 2026-12-05 observation in STATUS.md.
 - [x] Verify key-only Tehran SSH and automatic receipt of a synthetic SFTP file with the real local Bridge reader.
 

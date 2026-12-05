@@ -5,6 +5,7 @@
 | Decision | Consequence |
 | --- | --- |
 | Miqat is an offline Persian Windows application. | Core prayer-time and Adhan functions must work offline. |
+| The owner requested local Inbox and Outbox directories under the Miqat project for the existing Bridge. | A Windows Drive API transport is conditional on authorized direct access. Preserve the existing review and task execution rules. |
 | On 2026-12-02 the owner confirmed that the user selects a city to obtain its local prayer times. | Use the selected city for the timetable and its Adhan schedule. The list of supported cities and the source of their coordinates remain open. |
 | On 2026-12-02 the owner selected IRIB announcements as the accuracy reference. | For a minute-level announcement, a displayed value one minute earlier or later fails the comparison for that city, date and event. |
 | Display Fajr, Sunrise, Dhuhr, Asr, Sunset, Maghrib, Isha and Islamic Midnight. | Playback is configurable for each event. Disabling playback leaves the event visible. |

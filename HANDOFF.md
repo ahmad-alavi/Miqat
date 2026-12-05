@@ -16,6 +16,10 @@ The owner approved eight displayed events, individually configurable playback an
 
 ## Verify and resume
 
+For the requested Drive API path, configure a Google Cloud desktop OAuth client with Drive API enabled and authorize the Windows process for offline access. It needs to list and download intended Inbox files and create and read back report files in Outbox. The `drive.file` scope applies to files the app creates or the user grants to it. Selecting a folder alone does not grant this scope for every externally created file in it. For unattended intake of externally created tasks, a dedicated account with access to the relevant folders can use `drive.readonly` for intake and `drive.file` for app-created reports in an app-authorized Outbox. Keep credentials outside Git. [Drive scopes](https://developers.google.com/workspace/drive/api/guides/api-specific-auth) · [Desktop authorization](https://developers.google.com/identity/protocols/oauth2/native-app)
+
+Use the existing Bridge with this repository root as the exchange folder. A future transport may download messages into Inbox and upload completed reports from Outbox. Preserve local review and approval. Once Windows can list the private Inbox and fetch the known probe directly, test one harmless supported message. Record its ID, byte hashes and UTC receipt and verified cloud return times. Never treat a legacy Outbox file as a new reply.
+
 Windows key-only login and a temporary automatic SFTP delivery through Tehran have been verified. See STATUS.md for the synthetic round trip and the outstanding Google Drive check. Check the second cloud probe by exact path and SHA-256. A late appearance alone does not establish its trigger. The desktop Bridge still reviews local files only. A persistent transport and its permissions require an owner decision. Neither checkout specifies a German server dependency.
 
 Run `node research/compare-tehran-form.mjs` after building to compare the four seasonal form dates. The xUnit suite now also checks four dated Tehran TV schedules in Azar. Seek dated schedules in another season or time-stamped recordings to verify actual audio onset.

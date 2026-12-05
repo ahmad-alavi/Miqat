@@ -4,6 +4,8 @@
 
 ### Bridge verification
 
+- Set up local, Git-ignored Bridge queues and recorded the Windows Drive API authentication blocker.
+
 - Verified key-based SSH and temporary automatic SFTP delivery through Tehran. Checked delayed and fresh cloud probes separately.
 
 - Rechecked task 008 report integrity and recorded the timed cloud Inbox delivery test on Windows.
