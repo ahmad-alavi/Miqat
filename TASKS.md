@@ -19,6 +19,8 @@
 
 ## Pending decisions
 
+- [x] Compare Tehran’s three scheduled Adhan starts on four consecutive dates with the console and the same-day IRIB form.
+
 - [x] Archive four seasonal Tehran form rows and verify both display precisions through the offline console.
 
 - [x] Compare candidate definitions for all eight events and record a dated five-event Tehran example in [RESEARCH.md](RESEARCH.md).

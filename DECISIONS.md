@@ -40,7 +40,7 @@ WPF and MVVM are proposed for future Windows UI development. The component respo
 
 ## Open
 
-The relationship between Tehran's regional announcements and the public IRIB city/date form still needs a same-date comparison. The four seasonal web rows serve as a secondary reference.
+Tehran TV’s 11–14 Azar schedules give a direct reference for scheduled starts. The public city/date form remains secondary. Actual transmission times and seasonal coverage remain open. [Evidence](RESEARCH.md#tehran-tv-scheduled-adhan-starts)
 
 The combined regression check documents the evidence for the approved Mashhad exception and the one-minute loss of accuracy that applying it in Ahvaz would cause.
 

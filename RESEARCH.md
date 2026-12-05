@@ -1,5 +1,18 @@
 # Research and assumptions
 
+## Tehran TV scheduled Adhan starts
+
+On 2026-12-05 we read the start column for the explicitly labelled Fajr, Dhuhr and Maghrib calls on four daily schedules. The local console reproduced all twelve published minutes. The second-precision values below came from the [IRIB prayer form](https://www.irib-news.ir/fa/prayer), using its dated POST route and Tehran city code 57. Times in each cell are ordered Fajr, Dhuhr, Maghrib.
+
+| Tehran TV daily schedule | Scheduled local starts (HH:mm) | IRIB form (HH:mm:ss) |
+| --- | --- | --- |
+| [11 Azar 1405](https://tv5.ir/conductor?date=1405-09-11) | 05:27 / 11:54 / 17:11 | 05:27:30 / 11:53:54 / 17:11:07 |
+| [12 Azar 1405](https://tv5.ir/conductor?date=1405-09-12) | 05:28 / 11:54 / 17:11 | 05:28:17 / 11:54:17 / 17:11:03 |
+| [13 Azar 1405](https://tv5.ir/conductor?date=1405-09-13) | 05:29 / 11:54 / 17:11 | 05:29:04 / 11:54:41 / 17:11:00 |
+| [14 Azar 1405](https://tv5.ir/conductor?date=1405-09-14) | 05:30 / 11:55 / 17:11 | 05:29:50 / 11:55:06 / 17:11:00 |
+
+Nearest-minute rounding of the form (half up) matches ten of the twelve schedule entries. Fajr on 11 Azar and Dhuhr on 13 Azar round one minute later than the schedule. The schedules for 14 Esfand 1404, 14 Ordibehesht and 14 Mordad 1405 returned the requested date and column headings with no programme rows when checked. These four Azar schedules establish planned start times to the minute. Actual audio onset and other seasons remain unverified.
+
 ## Tehran city/date form across four seasons
 
 On 2026-12-05 we archived the five displayed times for Tehran on the 14th of Esfand 1404 and Ordibehesht, Mordad and Azar 1405. The public form uses province 8 and city 57. Select Tehran and the Solar Hijri date or POST to the dated address recorded in the [offline fixture](research/tehran-prayer-form.json). The form ends at Maghrib. Actual on-air transmission times and midnight require separate evidence. [IRIB prayer form](https://www.irib-news.ir/fa/prayer)

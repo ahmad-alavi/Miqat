@@ -4,6 +4,8 @@
 
 ## Verified baseline
 
+On 2026-12-05 the three Tehran Adhan times matched all twelve scheduled starts for 11–14 Azar. The build had zero warnings or errors and all 11 tests passed. [Schedule evidence](RESEARCH.md#tehran-tv-scheduled-adhan-starts)
+
 On 2026-12-05 the Tehran console matched 15 of 20 rounded minutes and one published second in a four-season comparison against the public IRIB city/date form. The maximum difference was 50 seconds. [Tehran evidence](RESEARCH.md#tehran-citydate-form-across-four-seasons)
 
 On 2026-12-03 the expanded regression fixture contained 45 reference values. The C# console matched 39, including 36 of the 39 published minutes. Across two new spring Mashhad bulletins the two midnights and one sunrise displayed one minute late. All seven tests passed and the build reported zero warnings or errors. [Spring comparison](RESEARCH.md#spring-mashhad-validation)

@@ -6,6 +6,25 @@ namespace Miqat.Tests;
 
 public class PrayerTimesTests
 {
+    // Transcribed start times from Tehran TV's dated schedules, linked in RESEARCH.md.
+    [Theory]
+    [InlineData("2026-12-02", "05:27", "11:54", "17:11")]
+    [InlineData("2026-12-03", "05:28", "11:54", "17:11")]
+    [InlineData("2026-12-04", "05:29", "11:54", "17:11")]
+    [InlineData("2026-12-05", "05:30", "11:55", "17:11")]
+    public void TehranAdhanMatchesScheduledStartMinutes(string day, string fajr, string dhuhr, string maghrib)
+    {
+        var date = DateOnly.ParseExact(day, "yyyy-MM-dd", CultureInfo.InvariantCulture);
+        var city = CityCatalog.Cities.Single(city => city.Name == "Tehran");
+        var times = TehranCalculation.Calculate(city, date);
+        foreach (var (instant, expected) in new[] { (times.Fajr, fajr), (times.Dhuhr, dhuhr), (times.Maghrib, maghrib) })
+        {
+            var rounded = instant.AddSeconds(30);
+            Assert.Equal(date, DateOnly.FromDateTime(rounded.DateTime));
+            Assert.Equal(expected, rounded.ToString("HH:mm", CultureInfo.InvariantCulture));
+        }
+    }
+
     [Fact]
     public void ReproducesReferenceComparisonAtBulletinPrecision()
     {

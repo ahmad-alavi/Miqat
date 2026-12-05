@@ -16,7 +16,7 @@ The owner approved eight displayed events, individually configurable playback an
 
 ## Verify and resume
 
-After building, run `node research/compare-tehran-form.mjs` for Tehran. Seek a dated Tehran broadcast bulletin to check how the station announces the five cases that differ after rounding.
+Run `node research/compare-tehran-form.mjs` after building to compare the four seasonal form dates. The xUnit suite now also checks four dated Tehran TV schedules in Azar. Seek dated schedules in another season or time-stamped recordings to verify actual audio onset.
 
 Run the C# tests for the approved Mashhad midnight rule and the ten additional observations. Run `node research/compare-bulletins.mjs` to compare the two uniform endpoint conventions independently. See the [combined comparison](RESEARCH.md#combined-midnight-comparison-with-miqat-coordinates).
 

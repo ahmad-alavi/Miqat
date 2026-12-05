@@ -4,6 +4,8 @@
 
 ### Offline calculations
 
+- Added four dated Tehran TV regression cases covering twelve scheduled Adhan starts.
+
 - Added a reproducible 20-value Tehran comparison using both output modes of the offline console.
 
 - Expanded the regional regression fixture to 45 values and recorded two Mashhad spring midnight discrepancies and one sunrise discrepancy.
