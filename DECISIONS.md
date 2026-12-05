@@ -40,6 +40,8 @@ WPF and MVVM are proposed for future Windows UI development. The component respo
 
 ## Open
 
+A temporary Tehran SFTP receiver has passed an end-to-end file integrity check. Selection and deployment of a permanent Bridge transport, service account and polling policy remain open. See [STATUS.md](STATUS.md).
+
 Tehran TV’s 11–14 Azar schedules give a direct reference for scheduled starts. The public city/date form remains secondary. Actual transmission times and seasonal coverage remain open. [Evidence](RESEARCH.md#tehran-tv-scheduled-adhan-starts)
 
 The combined regression check documents the evidence for the approved Mashhad exception and the one-minute loss of accuracy that applying it in Ahvaz would cause.

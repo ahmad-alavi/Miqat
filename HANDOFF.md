@@ -16,7 +16,7 @@ The owner approved eight displayed events, individually configurable playback an
 
 ## Verify and resume
 
-For Bridge, check whether the dated probe in STATUS.md appeared later and compare its bytes to the cloud SHA-256. Retry with a fresh name after checking Drive for desktop connection and sync status. Acceptance requires automatic arrival and matching bytes without an Explorer refresh. The service in Tehran answered SSH on TCP 22; strict host verification stopped the session before login. Verify its RSA fingerprint independently through the provider console before attempting key authentication. Neither checkout specifies a German server dependency.
+Windows key-only login and a temporary automatic SFTP delivery through Tehran have been verified. See STATUS.md for the synthetic round trip and the outstanding Google Drive check. Check the second cloud probe by exact path and SHA-256. A late appearance alone does not establish its trigger. The desktop Bridge still reviews local files only. A persistent transport and its permissions require an owner decision. Neither checkout specifies a German server dependency.
 
 Run `node research/compare-tehran-form.mjs` after building to compare the four seasonal form dates. The xUnit suite now also checks four dated Tehran TV schedules in Azar. Seek dated schedules in another season or time-stamped recordings to verify actual audio onset.
 

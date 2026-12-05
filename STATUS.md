@@ -4,6 +4,12 @@
 
 ## Verified baseline
 
+On 2026-12-05 Windows authenticated to the Tehran server using only the dedicated local key and strict verification of the previously accepted host key. Read-only inspection found Ubuntu 24.04 LTS, two CPUs, 1.9 GiB RAM, 17 GiB free on the root filesystem, a synchronized UTC clock and TCP 22 listening. The only failed systemd unit was swapfile.swap. The swap file was zero bytes and no swap was active.
+
+In a temporary SFTP test, the Windows receiver listed a private server directory before a final JSON file existed. A separate publisher renamed a staged upload to the final name. Automatic polling then found it, downloaded it, and passed it to the existing Bridge.Core.Review reader. After 47.7 seconds from watcher start, the task ID matched and the SHA-256 of all 361 bytes matched at the source, on the server and in the local reader (`723F2FCD8A095F863D8F3C87F3FFE3481A5BE707FA7436C2A927204BF759181E`). The sample required local approval and disabled execution. The test cleaned up the temporary files. No persistent receiver, server queue or desktop integration was installed.
+
+The earlier cloud probe eventually appeared in the Windows Inbox and matched its cloud hash. Its arrival time and trigger are unknown. A second 57-byte cloud copy, `miqat-auto-73wsfzt81g.txt`, was created at 17:22:18 UTC after a negative baseline. The direct monitor and 18 automatic directory scans did not see it. At 17:28:31 UTC it was still absent. The Drive delivery criterion remains open.
+
 On 2026-12-05 all 11 Miqat and 19 separate MiqatBridge tests passed using the existing builds. The separate Bridge checkout was clean at `0f07bd9`. Its task 008 input and base report matched both hashes recorded in the detailed report.
 
 The cloud-to-Windows check is open. The local target was absent at 15:15:56 UTC. At 15:16:19 UTC a Drive-side copy created `miqat-auto-3f3iqh53z1.txt` in the verified Bridge Inbox. Cloud metadata confirmed 57 bytes and SHA-256 `5515002e5e4cb146ad55c3082f6c40dced5fa7e4a70699e9a9e0b1f4e65ec410`. A four-minute exact-path monitor started before creation and an overlapping series of twelve automatic directory scans ten seconds apart both ended without seeing the copy. Explorer was never refreshed. This tests file delivery to Windows. The desktop review UI was not part of this run. The delay's cause is unknown.
