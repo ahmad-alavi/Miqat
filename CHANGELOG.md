@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Bridge verification
+
+- Rechecked task 008 report integrity and recorded the timed cloud Inbox delivery test on Windows.
+
 ### Offline calculations
 
 - Added four dated Tehran TV regression cases covering twelve scheduled Adhan starts.

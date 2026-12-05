@@ -4,6 +4,10 @@
 
 ## Verified baseline
 
+On 2026-12-05 all 11 Miqat and 19 separate MiqatBridge tests passed using the existing builds. The separate Bridge checkout was clean at `0f07bd9`. Its task 008 input and base report matched both hashes recorded in the detailed report.
+
+The cloud-to-Windows check is open. The local target was absent at 15:15:56 UTC. At 15:16:19 UTC a Drive-side copy created `miqat-auto-3f3iqh53z1.txt` in the verified Bridge Inbox. Cloud metadata confirmed 57 bytes and SHA-256 `5515002e5e4cb146ad55c3082f6c40dced5fa7e4a70699e9a9e0b1f4e65ec410`. A four-minute exact-path monitor started before creation and an overlapping series of twelve automatic directory scans ten seconds apart both ended without seeing the copy. Explorer was never refreshed. This tests file delivery to Windows. The desktop review UI was not part of this run. The delay's cause is unknown.
+
 On 2026-12-05 the three Tehran Adhan times matched all twelve scheduled starts for 11–14 Azar. The build had zero warnings or errors and all 11 tests passed. [Schedule evidence](RESEARCH.md#tehran-tv-scheduled-adhan-starts)
 
 On 2026-12-05 the Tehran console matched 15 of 20 rounded minutes and one published second in a four-season comparison against the public IRIB city/date form. The maximum difference was 50 seconds. [Tehran evidence](RESEARCH.md#tehran-citydate-form-across-four-seasons)

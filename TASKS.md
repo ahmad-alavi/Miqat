@@ -19,6 +19,8 @@
 
 ## Pending decisions
 
+- [ ] Verify cloud-to-Windows Bridge Inbox delivery with a fresh file and matching hash, without manually refreshing Explorer. See the 2026-12-05 observation in STATUS.md.
+
 - [x] Compare Tehran’s three scheduled Adhan starts on four consecutive dates with the console and the same-day IRIB form.
 
 - [x] Archive four seasonal Tehran form rows and verify both display precisions through the offline console.

@@ -16,6 +16,8 @@ The owner approved eight displayed events, individually configurable playback an
 
 ## Verify and resume
 
+For Bridge, check whether the dated probe in STATUS.md appeared later and compare its bytes to the cloud SHA-256. Retry with a fresh name after checking Drive for desktop connection and sync status. Acceptance requires automatic arrival and matching bytes without an Explorer refresh. The service in Tehran answered SSH on TCP 22; strict host verification stopped the session before login. Verify its RSA fingerprint independently through the provider console before attempting key authentication. Neither checkout specifies a German server dependency.
+
 Run `node research/compare-tehran-form.mjs` after building to compare the four seasonal form dates. The xUnit suite now also checks four dated Tehran TV schedules in Azar. Seek dated schedules in another season or time-stamped recordings to verify actual audio onset.
 
 Run the C# tests for the approved Mashhad midnight rule and the ten additional observations. Run `node research/compare-bulletins.mjs` to compare the two uniform endpoint conventions independently. See the [combined comparison](RESEARCH.md#combined-midnight-comparison-with-miqat-coordinates).
