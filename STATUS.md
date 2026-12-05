@@ -1,6 +1,6 @@
 # Project status
 
-[Miqat.slnx](Miqat.slnx) builds the offline C# calculation engine and its developer console. The console accepts Gregorian or Solar Hijri dates and any of four bundled Iranian cities. It prints Fajr, sunrise, Dhuhr, sunset, Maghrib and Islamic midnight. Separate Asr and Isha definitions, desktop UI and playback remain open.
+[Miqat.slnx](Miqat.slnx) builds the offline C# calculation engine and its developer console. The console accepts Gregorian or Solar Hijri dates and any of four bundled Iranian cities. It prints Fajr, sunrise, Dhuhr, sunset, Maghrib and Islamic midnight. Services now models independent playback settings for all eight events. Separate Asr and Isha definitions, settings persistence, desktop UI, scheduling and audio remain open.
 
 ## Verified baseline
 

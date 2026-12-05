@@ -10,7 +10,7 @@ The solution, three project references, console entry point and xUnit smoke test
 
 ## Architecture and approved decisions
 
-Core is the independent calculation library. Services, Console and Tests each reference Core. C#, .NET 10 and xUnit are approved for this infrastructure. WPF and MVVM remain proposals. See [ARCHITECTURE.md](ARCHITECTURE.md).
+Core is the independent calculation library. Services and Console reference Core. Tests reference Core and Services. C#, .NET 10 and xUnit are approved for this infrastructure. WPF and MVVM remain proposals. See [ARCHITECTURE.md](ARCHITECTURE.md).
 
 The owner approved eight displayed events, individually configurable playback and automatic Adhan at Fajr, Dhuhr and Maghrib by default. The project must remain transferable across accounts, providers, models, agents and human maintainers. The owner retains design authority. See [REQUIREMENTS.md](REQUIREMENTS.md), [DECISIONS.md](DECISIONS.md) and [DESIGN.md](DESIGN.md).
 
@@ -32,6 +32,6 @@ For the Mashhad midnight residual, start with the [five consecutive bulletins](R
    The [city sample](research/iranian-city-sample.json) is the research input for coordinates. Review the city list and coordinate provenance before adopting a production catalogue.
 3. Run the [console examples](BUILD.md) and compare Mashhad, Ahvaz and Qom on 2026-12-02. The C# reference test checks all 45 entries, including the six known residuals documented in [STATUS.md](STATUS.md). The offline engine and console currently provide Fajr, sunrise, Dhuhr, sunset, Maghrib and Islamic midnight for a selected city and date.
 
-The [approved product scope](REQUIREMENTS.md) includes those six events plus Asr and Isha. All eight remain visible regardless of playback settings. Automatic Adhan defaults to on for Fajr, Dhuhr and Maghrib and off for the other five events. Users can change each setting independently. Desktop display and playback are pending implementation and require separate authorization under [AGENTS.md](AGENTS.md).
+The [approved product scope](REQUIREMENTS.md) includes those six events plus Asr and Isha. All eight remain visible regardless of playback settings. Automatic Adhan defaults to on for Fajr, Dhuhr and Maghrib and off for the other five events. Services implements the independent settings in `PlaybackSettings`. Persistence, desktop display, scheduling and audio are pending implementation and require separate authorization under [AGENTS.md](AGENTS.md).
 
 Before implementing Asr or Isha, settle which instant each should display when IRIB supplies no separate announcement. For Asr, distinguish the prayer window from the preferred time and select a calculation rule for that instant. For Isha, choose the intended instant and its source before adopting a twilight criterion. The 14° value in the PrayTimes Tehran preset is a candidate. See the [research notes](RESEARCH.md) and [decision record](DECISIONS.md).

@@ -21,6 +21,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\Miqat.Core\Miqat.Core.csproj" />
+    <ProjectReference Include="..\..\src\Miqat.Services\Miqat.Services.csproj" />
   </ItemGroup>
 
 </Project>

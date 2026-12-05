@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added independent playback settings for all eight events with automatic playback enabled by default for Fajr, Dhuhr and Maghrib.
+
 - Clarified the implemented six-event console, approved eight-event display and playback defaults, and outstanding Asr and Isha definitions in the handoff.
 
 ### Bridge verification

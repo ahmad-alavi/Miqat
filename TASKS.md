@@ -57,6 +57,10 @@
 - [ ] Obtain UI and visual design direction from the product owner.
 - [x] Obtain authorization for the six-event engine and developer console.
 
+## Playback settings
+
+- [x] Implement the authorized eight independent playback settings and cover defaults and overrides with xUnit.
+
 ## Proposed acceptance checks for later implementation
 
 - [x] Compare the six-event engine with the published reference cases without loading the UI.
